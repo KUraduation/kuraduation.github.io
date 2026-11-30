@@ -62977,5 +62977,2707 @@
             "en": "SPORTS BIOMECHANICS"
         },
         "credit": 3
+    },
+    "ACEE337": {
+        "name": {
+            "ko": "제로에너지커뮤니티시스템",
+            "en": "ZERO-ENERGY COMMUNITY SYSTEMS"
+        },
+        "credit": 3
+    },
+    "ACEE403": {
+        "name": {
+            "ko": "교통계획및실습",
+            "en": "TRANSPORTATION PLANNING AND PRACTICE"
+        },
+        "credit": 3
+    },
+    "AICS207": {
+        "name": {
+            "ko": "데이터통신",
+            "en": "DATA COMMUNICATIONS"
+        },
+        "credit": 3
+    },
+    "AICS208": {
+        "name": {
+            "ko": "AI와데이터거버넌스",
+            "en": "AI AND DATA GOVERNANCE"
+        },
+        "credit": 3
+    },
+    "AICS309": {
+        "name": {
+            "ko": "컴퓨터네트워크",
+            "en": "COMPUTER NETWORKS"
+        },
+        "credit": 3
+    },
+    "AICS334": {
+        "name": {
+            "ko": "개인정보보호와활용개론",
+            "en": "INTRODUCTION TO PERSONAL DATA PROTECTION AND USE"
+        },
+        "credit": 3
+    },
+    "AICS335": {
+        "name": {
+            "ko": "하드웨어보안",
+            "en": "HARDWARE SECURITY"
+        },
+        "credit": 3
+    },
+    "AICS336": {
+        "name": {
+            "ko": "보안SW솔루션운영",
+            "en": "SECURITY SOFTWARE SOLUTIONS OPERATIONS"
+        },
+        "credit": 3
+    },
+    "AISE121": {
+        "name": {
+            "ko": "프로젝트학기Ⅰ",
+            "en": "PROJECT SEMESTERⅠ"
+        },
+        "credit": 3
+    },
+    "AISE122": {
+        "name": {
+            "ko": "프로젝트학기Ⅱ",
+            "en": "PROJECT SEMESTER Ⅱ"
+        },
+        "credit": 3
+    },
+    "AISE123": {
+        "name": {
+            "ko": "프로젝트학기Ⅲ",
+            "en": "PROJECT SEMESTER Ⅲ"
+        },
+        "credit": 3
+    },
+    "AISE124": {
+        "name": {
+            "ko": "프로젝트학기Ⅳ",
+            "en": "PROJECT SEMESTER Ⅳ"
+        },
+        "credit": 3
+    },
+    "AISE125": {
+        "name": {
+            "ko": "프로젝트학기Ⅴ",
+            "en": "PROJECT SEMESTER Ⅴ"
+        },
+        "credit": 3
+    },
+    "AISE207": {
+        "name": {
+            "ko": "AI신호및시스템",
+            "en": "AI SIGNALS AND SYSTEMS"
+        },
+        "credit": 3
+    },
+    "AISE208": {
+        "name": {
+            "ko": "지능형VLSI설계",
+            "en": "INTELLIGENT VLSI DESIGN"
+        },
+        "credit": 3
+    },
+    "AISE304": {
+        "name": {
+            "ko": "차세대로직반도체소자",
+            "en": "NEXT-GENERATION LOGIC SEMICONDUCTOR DEVICES"
+        },
+        "credit": 3
+    },
+    "AISE305": {
+        "name": {
+            "ko": "광및전력반도체",
+            "en": "OPTICAL AND POWER SEMICONDUCTORS"
+        },
+        "credit": 3
+    },
+    "AISE307": {
+        "name": {
+            "ko": "첨단플라즈마공학및진단",
+            "en": "ADVANCED PLASMA ENGINEERING AND DIAGNOSTICS"
+        },
+        "credit": 3
+    },
+    "AISE308": {
+        "name": {
+            "ko": "플라즈마진단데이터사이언스",
+            "en": "DATA-SCIENCE BASED PLASMA DIAGNOSTICS"
+        },
+        "credit": 3
+    },
+    "AISE404": {
+        "name": {
+            "ko": "지능형시스템시뮬레이션",
+            "en": "INTELLIGENT SYSTEM SIMULATION"
+        },
+        "credit": 3
+    },
+    "AISE411": {
+        "name": {
+            "ko": "시스템반도체회로설계",
+            "en": "SYSTEM INTEGRATED CIRCUIT DESIGN"
+        },
+        "credit": 3
+    },
+    "APSD201": {
+        "name": {
+            "ko": "기초파이썬프로그래밍",
+            "en": "BASIC PYTHON PROGRAMMING"
+        },
+        "credit": 3
+    },
+    "APSD402": {
+        "name": {
+            "ko": "AI·빅데이터·행정·사회캡스톤디자인PBL",
+            "en": "AI, BIG DATA, PUBLIC ADMINISTRATION, AND SOCIETY CAPSTONE DESIGN PBL"
+        },
+        "credit": 3
+    },
+    "ARDE411": {
+        "name": {
+            "ko": "졸업연구(종합설계)",
+            "en": "GRADUATION RESEARCH (CAPSTONE DESIGN)"
+        },
+        "credit": 3
+    },
+    "BDSC212": {
+        "name": {
+            "ko": "AI/DS를위한수학",
+            "en": "MATHEMATICS FOR AI AND DATA SCIENCE"
+        },
+        "credit": 3
+    },
+    "BDSC214": {
+        "name": {
+            "ko": "데이터사이언스와수리모델링",
+            "en": "MATHEMATICAL MODELS FOR DATA SCIENCE"
+        },
+        "credit": 3
+    },
+    "BDSC329": {
+        "name": {
+            "ko": "사이언티픽머신러닝캡스톤디자인",
+            "en": "SCIENTIFIC MACHINE LEARNING CAPSTONE DESIGN"
+        },
+        "credit": 3
+    },
+    "BDSC414": {
+        "name": {
+            "ko": "인터랙티브데이터사이언스캡스톤디자인",
+            "en": "INTERACTIVE DATA SCIENCE CAPSTONE DESIGN"
+        },
+        "credit": 3
+    },
+    "BDSC415": {
+        "name": {
+            "ko": "대형언어모델기반자연어처리캡스톤디자인",
+            "en": "LARGE LANGUAGE MODEL-BASED NATURAL LANGUAGE PROCESSING CAPSTONE DESIGN"
+        },
+        "credit": 3
+    },
+    "BSMS320": {
+        "name": {
+            "ko": "유전자치료학",
+            "en": "PRINCIPLES OF GENE THERAPY"
+        },
+        "credit": 3
+    },
+    "BUSS220": {
+        "name": {
+            "ko": "AI비즈니스모델",
+            "en": "AI BUSINESS MODELS"
+        },
+        "credit": 3
+    },
+    "BUSS221": {
+        "name": {
+            "ko": "AI와경영의수리적원리I",
+            "en": "MATHEMATICAL PRINCIPLES OF AI AND BUSINESS I"
+        },
+        "credit": 3
+    },
+    "BUSS223": {
+        "name": {
+            "ko": "반도체경영",
+            "en": "MANAGEMENT OF SEMICONDUCTOR BUSINESS"
+        },
+        "credit": 3
+    },
+    "BUSS260": {
+        "name": {
+            "ko": "글로벌전략",
+            "en": "GLOBAL STRATEGY"
+        },
+        "credit": 3
+    },
+    "BUSS308": {
+        "name": {
+            "ko": "알고리즘기반경영의사결정",
+            "en": "ALGORITHM-BASED BUSINESS DECISION-MAKING"
+        },
+        "credit": 3
+    },
+    "BUSS310": {
+        "name": {
+            "ko": "경영을위한AI의이해와활용",
+            "en": "UNDERSTANDING AND APPLYING AI FOR BUSINESS"
+        },
+        "credit": 3
+    },
+    "BUSS312": {
+        "name": {
+            "ko": "데이터기반마케팅",
+            "en": "DATA-DRIVEN MARKETING"
+        },
+        "credit": 3
+    },
+    "BUSS329": {
+        "name": {
+            "ko": "비시장전략",
+            "en": "NONMARKET STRATEGY"
+        },
+        "credit": 3
+    },
+    "BUSS332": {
+        "name": {
+            "ko": "무역분쟁과글로벌기업",
+            "en": "TRADE DISPUTES AND GLOBAL FIRMS"
+        },
+        "credit": 3
+    },
+    "BUSS371": {
+        "name": {
+            "ko": "AI와경영의수리적원리II",
+            "en": "MATHEMATICAL PRINCIPLES OF AI AND BUSINESS II"
+        },
+        "credit": 3
+    },
+    "BUSS426": {
+        "name": {
+            "ko": "AI와자산관리",
+            "en": "AI AND ASSET MANAGEMENT"
+        },
+        "credit": 3
+    },
+    "CHEM391": {
+        "name": {
+            "ko": "화학교과교육론",
+            "en": "CHEMISTRY TEACHING METHODS"
+        },
+        "credit": 3
+    },
+    "CHEM394": {
+        "name": {
+            "ko": "화학교과교재연구및지도법",
+            "en": "CHEMISTRY TEACHING MATERIALS AND METHODS"
+        },
+        "credit": 3
+    },
+    "COMM414": {
+        "name": {
+            "ko": "차세대코딩및정보이론",
+            "en": "NEXT-GENERATION CODING AND INFORMATION THEORY"
+        },
+        "credit": 3
+    },
+    "COOP069": {
+        "name": {
+            "ko": "실습연계직무교육B",
+            "en": "INTERNSHIP-LINKED JOB TRAINING B"
+        },
+        "credit": 6
+    },
+    "CUHC205": {
+        "name": {
+            "ko": "매스미디어시대의문화유산",
+            "en": "CULTURAL HERITAGE IN MASS MEDIA"
+        },
+        "credit": 3
+    },
+    "CUHC218": {
+        "name": {
+            "ko": "문화유산컴퓨터그래픽스",
+            "en": "COMPUTER GRAPHICS FOR CULTURAL HERITAGE"
+        },
+        "credit": 3
+    },
+    "CUHC243": {
+        "name": {
+            "ko": "AI디지털문화유산Ⅰ",
+            "en": "AI AND DIGITAL CULTURAL HERITAGE I"
+        },
+        "credit": 3
+    },
+    "CUHC244": {
+        "name": {
+            "ko": "AI디지털문화유산Ⅱ",
+            "en": "AI AND DIGITAL CULTURAL HERITAGE II"
+        },
+        "credit": 3
+    },
+    "CUHC318": {
+        "name": {
+            "ko": "AI와지역인문학",
+            "en": "AI AND LOCAL HUMANITIES"
+        },
+        "credit": 3
+    },
+    "CUHC419": {
+        "name": {
+            "ko": "지역문화유산과3D에셋Ⅰ",
+            "en": "REGIONAL CULTURAL HERITAGE AND 3D ASSETS I"
+        },
+        "credit": 3
+    },
+    "CUHC420": {
+        "name": {
+            "ko": "지역문화유산과3D에셋Ⅱ",
+            "en": "REGIONAL CULTURAL HERITAGE AND 3D ASSETS II"
+        },
+        "credit": 3
+    },
+    "CUHC421": {
+        "name": {
+            "ko": "문화ICT캡스톤디자인Ⅲ",
+            "en": "CULTURAL ICT CAPSTONE DESIGN III"
+        },
+        "credit": 3
+    },
+    "CUHC422": {
+        "name": {
+            "ko": "문화ICT캡스톤디자인Ⅳ",
+            "en": "CULTURAL ICT CAPSTONE DESIGN IV"
+        },
+        "credit": 3
+    },
+    "DCSS101": {
+        "name": {
+            "ko": "컴퓨터언어I",
+            "en": "COMPUTER LANGUAGE I"
+        },
+        "credit": 3
+    },
+    "DCSS102": {
+        "name": {
+            "ko": "컴퓨터언어Ⅱ",
+            "en": "COMPUTER LANGUAGE II"
+        },
+        "credit": 3
+    },
+    "DCSS103": {
+        "name": {
+            "ko": "컴퓨터언어실습Ⅰ",
+            "en": "COMPUTER LANGUAGE AND TRAINING I"
+        },
+        "credit": 1
+    },
+    "DCSS104": {
+        "name": {
+            "ko": "컴퓨터언어실습Ⅱ",
+            "en": "COMPUTER LANGUAGE AND TRAINING II"
+        },
+        "credit": 1
+    },
+    "DCSS105": {
+        "name": {
+            "ko": "전산프로그래밍언어및실습",
+            "en": "COMPUTER SCIENCE PROGRAMMING LANGUAGE AND TRAINING"
+        },
+        "credit": 3
+    },
+    "DCSS121": {
+        "name": {
+            "ko": "프로젝트학기Ⅰ",
+            "en": "PROJECT SEMESTERⅠ"
+        },
+        "credit": 3
+    },
+    "DCSS122": {
+        "name": {
+            "ko": "프로젝트학기Ⅱ",
+            "en": "PROJECT SEMESTER Ⅱ"
+        },
+        "credit": 3
+    },
+    "DCSS123": {
+        "name": {
+            "ko": "프로젝트학기Ⅲ",
+            "en": "PROJECT SEMESTER Ⅲ"
+        },
+        "credit": 3
+    },
+    "DCSS124": {
+        "name": {
+            "ko": "프로젝트학기Ⅳ",
+            "en": "PROJECT SEMESTER Ⅳ"
+        },
+        "credit": 3
+    },
+    "DCSS125": {
+        "name": {
+            "ko": "프로젝트학기Ⅴ",
+            "en": "PROJECT SEMESTER Ⅴ"
+        },
+        "credit": 3
+    },
+    "DCSS165": {
+        "name": {
+            "ko": "파이썬",
+            "en": "PYTHON"
+        },
+        "credit": 3
+    },
+    "DCSS201": {
+        "name": {
+            "ko": "자료구조",
+            "en": "DATA STRUCTURE"
+        },
+        "credit": 3
+    },
+    "DCSS203": {
+        "name": {
+            "ko": "디지털시스템",
+            "en": "DIGITAL SYSTEM"
+        },
+        "credit": 3
+    },
+    "DCSS204": {
+        "name": {
+            "ko": "프로그래밍언어론",
+            "en": "PROGRAMMING LANGUAGE"
+        },
+        "credit": 3
+    },
+    "DCSS205": {
+        "name": {
+            "ko": "시스템소프트웨어",
+            "en": "SYSTEM SOFTWARE"
+        },
+        "credit": 3
+    },
+    "DCSS206": {
+        "name": {
+            "ko": "정보통신",
+            "en": "INFORMATION COMMUNICATION"
+        },
+        "credit": 3
+    },
+    "DCSS207": {
+        "name": {
+            "ko": "컴퓨팅사고",
+            "en": "COMPUTATIONAL THINKING"
+        },
+        "credit": 3
+    },
+    "DCSS208": {
+        "name": {
+            "ko": "빅데이터개론",
+            "en": "INTRODUCTION TO BIGDATA"
+        },
+        "credit": 3
+    },
+    "DCSS209": {
+        "name": {
+            "ko": "Linux 실습",
+            "en": "LINUX PRACTISE"
+        },
+        "credit": 3
+    },
+    "DCSS210": {
+        "name": {
+            "ko": "컴퓨터구조",
+            "en": "COMPUTER ARCHITECTURE"
+        },
+        "credit": 3
+    },
+    "DCSS211": {
+        "name": {
+            "ko": "IoT 개론",
+            "en": "INTRODUCTION TO IOT"
+        },
+        "credit": 3
+    },
+    "DCSS212": {
+        "name": {
+            "ko": "윈도우즈프로그래밍및실습",
+            "en": "WINDOWS PROGRAMMING AND PRACTICE"
+        },
+        "credit": 3
+    },
+    "DCSS213": {
+        "name": {
+            "ko": "객체지향프로그래밍및실습",
+            "en": "OBJECT-ORIENTED PROGRAMMING PRACTISE"
+        },
+        "credit": 3
+    },
+    "DCSS214": {
+        "name": {
+            "ko": "어셈블리언어및실습",
+            "en": "ASSEMBLY LANGUAGE PRACTICE"
+        },
+        "credit": 3
+    },
+    "DCSS216": {
+        "name": {
+            "ko": "창의성설계",
+            "en": "CREATIVITY IDEA DESIGN"
+        },
+        "credit": 3
+    },
+    "DCSS220": {
+        "name": {
+            "ko": "IoT플랫폼및실습",
+            "en": "IOT PLATFORM WITH PRACTICE"
+        },
+        "credit": 3
+    },
+    "DCSS221": {
+        "name": {
+            "ko": "확률및통계",
+            "en": "INTRODUCTION TO PROBABILITY AND STATISTICS"
+        },
+        "credit": 3
+    },
+    "DCSS222": {
+        "name": {
+            "ko": "이산구조및연습",
+            "en": "DISCRETE MATHEMATICS AND PRACTICE"
+        },
+        "credit": 3
+    },
+    "DCSS301": {
+        "name": {
+            "ko": "운영체제",
+            "en": "OPERATING SYSTEM"
+        },
+        "credit": 3
+    },
+    "DCSS302": {
+        "name": {
+            "ko": "인공지능개론",
+            "en": "INTRODUCTION TO ARTIFICIAL INTELLIGENCE"
+        },
+        "credit": 3
+    },
+    "DCSS303": {
+        "name": {
+            "ko": "컴파일러",
+            "en": "COMPILER"
+        },
+        "credit": 3
+    },
+    "DCSS304": {
+        "name": {
+            "ko": "데이터베이스",
+            "en": "DATABASE"
+        },
+        "credit": 3
+    },
+    "DCSS305": {
+        "name": {
+            "ko": "수치해석",
+            "en": "NUMERICAL ANALYSIS"
+        },
+        "credit": 3
+    },
+    "DCSS307": {
+        "name": {
+            "ko": "컴퓨터네트워크",
+            "en": "COMPUTER NETWORK"
+        },
+        "credit": 3
+    },
+    "DCSS308": {
+        "name": {
+            "ko": "정보보호",
+            "en": "COMPUTER SECURITY"
+        },
+        "credit": 3
+    },
+    "DCSS309": {
+        "name": {
+            "ko": "알고리즘",
+            "en": "ALGORITHM"
+        },
+        "credit": 3
+    },
+    "DCSS310": {
+        "name": {
+            "ko": "컴퓨터그래픽스",
+            "en": "COMPUTER GRAPHICS"
+        },
+        "credit": 3
+    },
+    "DCSS312": {
+        "name": {
+            "ko": "IoT인공지능",
+            "en": "ARTIFICIAL INTELLIGENCE FOR INTERNET OF THINGS"
+        },
+        "credit": 3
+    },
+    "DCSS314": {
+        "name": {
+            "ko": "리눅스시스템프로그래밍실습",
+            "en": "LINUX SYSTEM PROGRAMMING PRACTISE"
+        },
+        "credit": 3
+    },
+    "DCSS315": {
+        "name": {
+            "ko": "현장실습Ⅰ",
+            "en": "INTERNSHIP Ⅰ"
+        },
+        "credit": 3
+    },
+    "DCSS316": {
+        "name": {
+            "ko": "현장실습Ⅱ",
+            "en": "INTERNSHIP Ⅱ"
+        },
+        "credit": 3
+    },
+    "DCSS317": {
+        "name": {
+            "ko": "현장실습Ⅲ",
+            "en": "INTERNSHIP Ⅲ"
+        },
+        "credit": 6
+    },
+    "DCSS318": {
+        "name": {
+            "ko": "소프트웨어공학및실습",
+            "en": "SOFTWARE ENGINEERING WITH PRACTICE"
+        },
+        "credit": 3
+    },
+    "DCSS320": {
+        "name": {
+            "ko": "네트워크프로그래밍및실습",
+            "en": "NETWORK PROGRAMMING PRACTISE"
+        },
+        "credit": 3
+    },
+    "DCSS321": {
+        "name": {
+            "ko": "전산선형대수학",
+            "en": "COMPUTER LINEAR ALGEBRA"
+        },
+        "credit": 3
+    },
+    "DCSS322": {
+        "name": {
+            "ko": "임베디드컴퓨팅시스템",
+            "en": "EMBEDDED COMPUTING SYSTEMS"
+        },
+        "credit": 3
+    },
+    "DCSS324": {
+        "name": {
+            "ko": "블록체인개론",
+            "en": "INTRODUCTION TO BLOCKCHAIN"
+        },
+        "credit": 3
+    },
+    "DCSS326": {
+        "name": {
+            "ko": "융합정보학",
+            "en": "CONVERGENCE INFORMATICS"
+        },
+        "credit": 3
+    },
+    "DCSS327": {
+        "name": {
+            "ko": "딥러닝입문",
+            "en": "DEEP LEARNING BASICS"
+        },
+        "credit": 3
+    },
+    "DCSS328": {
+        "name": {
+            "ko": "딥러닝응용",
+            "en": "DEEP LEARNING APPLICATIONS"
+        },
+        "credit": 3
+    },
+    "DCSS329": {
+        "name": {
+            "ko": "시계열분석및응용",
+            "en": "TIME SERIES ANALYSIS AND APPLICATIONS"
+        },
+        "credit": 3
+    },
+    "DCSS330": {
+        "name": {
+            "ko": "거대언어모델과챗GPT",
+            "en": "LARGE LANGUAGE MODELS AND CHATGPT"
+        },
+        "credit": 3
+    },
+    "DCSS335": {
+        "name": {
+            "ko": "실감미디어컴퓨팅",
+            "en": "IMMERSIVE MEDIA COMPUTING"
+        },
+        "credit": 3
+    },
+    "DCSS402": {
+        "name": {
+            "ko": "오토마타",
+            "en": "AUTOMATA"
+        },
+        "credit": 3
+    },
+    "DCSS403": {
+        "name": {
+            "ko": "소프트웨어응용",
+            "en": "SOFTWARE APPLICATIONS"
+        },
+        "credit": 3
+    },
+    "DCSS404": {
+        "name": {
+            "ko": "클라우드컴퓨팅",
+            "en": "CLOUD COMPUTING"
+        },
+        "credit": 3
+    },
+    "DCSS405": {
+        "name": {
+            "ko": "ICT응용기술",
+            "en": "ICT APPLICATION TECHNOLOGY"
+        },
+        "credit": 3
+    },
+    "DCSS406": {
+        "name": {
+            "ko": "창업시뮬레이션",
+            "en": "START-UP SIMULATION"
+        },
+        "credit": 3
+    },
+    "DCSS409": {
+        "name": {
+            "ko": "컴퓨터비전",
+            "en": "COMPUTER VISION"
+        },
+        "credit": 3
+    },
+    "DCSS410": {
+        "name": {
+            "ko": "빅데이터분산처리시스템",
+            "en": "BIGDATA DISTRIBUTED PROCESSING SYSTEM"
+        },
+        "credit": 3
+    },
+    "DCSS411": {
+        "name": {
+            "ko": "데이타마이닝",
+            "en": "DATA MINING"
+        },
+        "credit": 3
+    },
+    "DCSS412": {
+        "name": {
+            "ko": "게임프로그래밍실습",
+            "en": "GAME PROGRAMMING PRACTICE"
+        },
+        "credit": 3
+    },
+    "DCSS414": {
+        "name": {
+            "ko": "임베디드시스템하드웨어실습",
+            "en": "EMBEDDED SYSTEM HARDWARE PRACTISE"
+        },
+        "credit": 3
+    },
+    "DCSS415": {
+        "name": {
+            "ko": "정보보호응용및실습",
+            "en": "COMPUTER SECURITY APPLICATIONS AND TRAINING"
+        },
+        "credit": 3
+    },
+    "DCSS417": {
+        "name": {
+            "ko": "컴퓨터통신및실습",
+            "en": "COMPUTER COMMUNICATION PRACTISE"
+        },
+        "credit": 3
+    },
+    "DCSS420": {
+        "name": {
+            "ko": "인터넷서버구축및관리실습",
+            "en": "OPERATION AND MANAGEMENT OF INTERNET SERVER PRACTISE"
+        },
+        "credit": 3
+    },
+    "DCSS421": {
+        "name": {
+            "ko": "인터넷및네트워크보안실습",
+            "en": "INTERNET AND NETWORK SECURITY PRACTISE"
+        },
+        "credit": 3
+    },
+    "DCSS422": {
+        "name": {
+            "ko": "멀티미디어시스템",
+            "en": "MULTIMEDIA SYSTEM"
+        },
+        "credit": 3
+    },
+    "DCSS425": {
+        "name": {
+            "ko": "스마트폰애플리케이션프로그래밍실습",
+            "en": "SMART-PHONE APPLICATION PROGRAMMING"
+        },
+        "credit": 3
+    },
+    "DCSS427": {
+        "name": {
+            "ko": "소프트웨어개발방법론",
+            "en": "METHODOLOGY FOR SOFTWARE DEVELOPMENT"
+        },
+        "credit": 3
+    },
+    "DCSS428": {
+        "name": {
+            "ko": "고신뢰시스템프로그래밍",
+            "en": "HIGH-RELIABILITY SYSTEMS PROGRAMMING"
+        },
+        "credit": 3
+    },
+    "DCSS429": {
+        "name": {
+            "ko": "IoT웹프로그래밍응용및실습",
+            "en": "IOT WEB PROGRAMMING APPLICATION PRACTICE"
+        },
+        "credit": 3
+    },
+    "DCSS431": {
+        "name": {
+            "ko": "자율모바일네트워크",
+            "en": "AUTONOMOUS MOBILE NETWORKS"
+        },
+        "credit": 3
+    },
+    "DCSS433": {
+        "name": {
+            "ko": "인간컴퓨터상호작용",
+            "en": "HUMAN-COMPUTER INTERACTION"
+        },
+        "credit": 3
+    },
+    "DCSS445": {
+        "name": {
+            "ko": "ICT 학점연계 프로젝트 인턴십Ⅰ",
+            "en": "ICT PROJECT INTERNSHIP WITH CREDITS Ⅰ"
+        },
+        "credit": 6
+    },
+    "DCSS446": {
+        "name": {
+            "ko": "ICT 학점연계 프로젝트 인턴십 Ⅱ",
+            "en": "ICT PROJECT INTERNSHIP WITH CREDITS Ⅱ"
+        },
+        "credit": 6
+    },
+    "DCSS451": {
+        "name": {
+            "ko": "캡스톤디자인I",
+            "en": "CAPSTONE DESIGN I"
+        },
+        "credit": 1
+    },
+    "DCSS452": {
+        "name": {
+            "ko": "캡스톤디자인II",
+            "en": "CAPSTONE DESIGN II"
+        },
+        "credit": 1
+    },
+    "DIHE201": {
+        "name": {
+            "ko": "전자기이론",
+            "en": "ELECTROMAGNETIC THEORY"
+        },
+        "credit": 3
+    },
+    "DIHE202": {
+        "name": {
+            "ko": "디지털헬스케어공학설계",
+            "en": "DIGITAL HEALTHCARE ENGINEERING DESIGN"
+        },
+        "credit": 3
+    },
+    "DIHE203": {
+        "name": {
+            "ko": "자료구조및알고리즘",
+            "en": "DATA STRUCTURES AND ALGORITHMS"
+        },
+        "credit": 3
+    },
+    "DIHE204": {
+        "name": {
+            "ko": "의학개론과의학용어",
+            "en": "INTRODUCTION TO MEDICINE AND MEDICAL TERMINOLOGY"
+        },
+        "credit": 3
+    },
+    "DIHE206": {
+        "name": {
+            "ko": "신호및시스템",
+            "en": "SIGNAL AND SYSTEM"
+        },
+        "credit": 3
+    },
+    "DIHE208": {
+        "name": {
+            "ko": "인공지능빅데이터응용수학",
+            "en": "APPLIED MATHEMATICS FOR AI AND BIG DATA"
+        },
+        "credit": 3
+    },
+    "DIHE301": {
+        "name": {
+            "ko": "의료통계학",
+            "en": "MEDICAL STATISTICS"
+        },
+        "credit": 3
+    },
+    "DIHE302": {
+        "name": {
+            "ko": "디지털영상처리",
+            "en": "DIGITAL IMAGE PROCESSING"
+        },
+        "credit": 3
+    },
+    "DIHE303": {
+        "name": {
+            "ko": "생체신호처리",
+            "en": "BIOMEDICAL SIGNALS AND SYSTEMS"
+        },
+        "credit": 3
+    },
+    "DIHE304": {
+        "name": {
+            "ko": "의료영상시스템",
+            "en": "MEDICAL IMAGING SYSTEMS"
+        },
+        "credit": 3
+    },
+    "DIHE305": {
+        "name": {
+            "ko": "디지털시스템",
+            "en": "DIGITAL SYSTEMS"
+        },
+        "credit": 3
+    },
+    "DIHE306": {
+        "name": {
+            "ko": "인체생리학",
+            "en": "HUMAN PHYSIOLOGY"
+        },
+        "credit": 3
+    },
+    "DIHE307": {
+        "name": {
+            "ko": "생체역학",
+            "en": "BIOMECHANICS"
+        },
+        "credit": 3
+    },
+    "DIHE308": {
+        "name": {
+            "ko": "근신경역학",
+            "en": "NEUROMUSCULAR MECHANICS"
+        },
+        "credit": 3
+    },
+    "DIHE310": {
+        "name": {
+            "ko": "인턴쉽",
+            "en": "INTERNSHIP"
+        },
+        "credit": 3
+    },
+    "DIHE401": {
+        "name": {
+            "ko": "의료인공지능",
+            "en": "AI FOR MEDICINE"
+        },
+        "credit": 3
+    },
+    "DIHE402": {
+        "name": {
+            "ko": "헬스케어정보시스템",
+            "en": "HEALTHCARE INFORMATION SYSTEMS"
+        },
+        "credit": 3
+    },
+    "DIHE403": {
+        "name": {
+            "ko": "생체계측공학",
+            "en": "BIOMEDICAL INSTRUMENTATION ENGINEERING"
+        },
+        "credit": 3
+    },
+    "DIHE404": {
+        "name": {
+            "ko": "진단및치료시스템",
+            "en": "DIAGNOSTIC AND THERAPEUTIC SYSTEMS"
+        },
+        "credit": 3
+    },
+    "DIHE405": {
+        "name": {
+            "ko": "뇌신경공학",
+            "en": "NEURAL ENGINEERING"
+        },
+        "credit": 3
+    },
+    "DIHE406": {
+        "name": {
+            "ko": "재활공학",
+            "en": "REHABILITATION ENGINEERING"
+        },
+        "credit": 3
+    },
+    "DIHE407": {
+        "name": {
+            "ko": "헬스케어창의설계",
+            "en": "CREATIVE DESIGN FOR HEALTHCARE"
+        },
+        "credit": 3
+    },
+    "DIHE408": {
+        "name": {
+            "ko": "글로벌헬스케어동향",
+            "en": "GLOBAL HEALTHCARE TRENDS"
+        },
+        "credit": 3
+    },
+    "DIHE410": {
+        "name": {
+            "ko": "의료기기와법제도",
+            "en": "LEGAL SYSTEM ON THE MEDICAL DEVICE"
+        },
+        "credit": 3
+    },
+    "DIHE412": {
+        "name": {
+            "ko": "스마트웰에이징",
+            "en": "SMART WELL-AGING"
+        },
+        "credit": 3
+    },
+    "DISS370": {
+        "name": {
+            "ko": "AI와국제학",
+            "en": "AI AND INTERNATIONAL STUDIES"
+        },
+        "credit": 3
+    },
+    "DMSE121": {
+        "name": {
+            "ko": "프로젝트학기Ⅰ",
+            "en": "PROJECT SEMESTERⅠ"
+        },
+        "credit": 3
+    },
+    "DMSE122": {
+        "name": {
+            "ko": "프로젝트학기Ⅱ",
+            "en": "PROJECT SEMESTER Ⅱ"
+        },
+        "credit": 3
+    },
+    "DMSE123": {
+        "name": {
+            "ko": "프로젝트학기Ⅲ",
+            "en": "PROJECT SEMESTER Ⅲ"
+        },
+        "credit": 3
+    },
+    "DMSE124": {
+        "name": {
+            "ko": "프로젝트학기Ⅳ",
+            "en": "PROJECT SEMESTER Ⅳ"
+        },
+        "credit": 3
+    },
+    "DMSE125": {
+        "name": {
+            "ko": "프로젝트학기Ⅴ",
+            "en": "PROJECT SEMESTER Ⅴ"
+        },
+        "credit": 3
+    },
+    "DMSE141": {
+        "name": {
+            "ko": "미래모빌리티개론",
+            "en": "INTRODUCTION TO FUTURE MOBILITY"
+        },
+        "credit": 3
+    },
+    "DMSE151": {
+        "name": {
+            "ko": "파이썬기초",
+            "en": "PYTHON BASICS"
+        },
+        "credit": 3
+    },
+    "DMSE170": {
+        "name": {
+            "ko": "IoT기초PBL",
+            "en": "IOT-BASED PBL"
+        },
+        "credit": 3
+    },
+    "DMSE201": {
+        "name": {
+            "ko": "자료구조개론",
+            "en": "INTRODUCTION TO DATA STRUCTURE"
+        },
+        "credit": 3
+    },
+    "DMSE203": {
+        "name": {
+            "ko": "기초역학개론",
+            "en": "INTRODUCTION TO FUNDAMENTAL MECHANICS"
+        },
+        "credit": 3
+    },
+    "DMSE207": {
+        "name": {
+            "ko": "선형대수학",
+            "en": "LINEAR ALGEBRA"
+        },
+        "credit": 3
+    },
+    "DMSE208": {
+        "name": {
+            "ko": "통신및네트워크",
+            "en": "DATA COMMUNICATION AND NETWORK"
+        },
+        "credit": 3
+    },
+    "DMSE209": {
+        "name": {
+            "ko": "확률과통계",
+            "en": "PROBABILITY AND STATISTICS FOR ENGINEERS AND SCIENTISTS"
+        },
+        "credit": 3
+    },
+    "DMSE212": {
+        "name": {
+            "ko": "지능형교통체계개론",
+            "en": "INTRODUCTION TO INTELLIGENT TRANSPORTATION SYSTEMS"
+        },
+        "credit": 3
+    },
+    "DMSE232": {
+        "name": {
+            "ko": "최적설계개론",
+            "en": "INTRODUCTION TO OPTIMUM DESIGN"
+        },
+        "credit": 3
+    },
+    "DMSE252": {
+        "name": {
+            "ko": "로봇설계/주행PBL",
+            "en": "ROBOT DESIGN/NAVIGATION PBL"
+        },
+        "credit": 3
+    },
+    "DMSE253": {
+        "name": {
+            "ko": "자율주행기반기술PBL",
+            "en": "BASIC AV TECHNOLOGY PBL"
+        },
+        "credit": 3
+    },
+    "DMSE264": {
+        "name": {
+            "ko": "센서및신호처리",
+            "en": "SENSORS AND SIGNAL PROCESSING"
+        },
+        "credit": 3
+    },
+    "DMSE308": {
+        "name": {
+            "ko": "차량동역학및제어",
+            "en": "ROAD VEHICLE DYNAMICS AND CONTROL"
+        },
+        "credit": 3
+    },
+    "DMSE313": {
+        "name": {
+            "ko": "교통운영분석",
+            "en": "TRANSPORTATION OPERATIONS AND ANALYSIS"
+        },
+        "credit": 3
+    },
+    "DMSE314": {
+        "name": {
+            "ko": "도시모빌리티시뮬레이션",
+            "en": "URBAN MOBILITY SIMULATION"
+        },
+        "credit": 3
+    },
+    "DMSE315": {
+        "name": {
+            "ko": "도시모빌리티데이터과학PBL",
+            "en": "URBAN MOBILITY DATA SCIENCE PBL"
+        },
+        "credit": 3
+    },
+    "DMSE323": {
+        "name": {
+            "ko": "인공지능로보틱스",
+            "en": "AI ROBOTICS"
+        },
+        "credit": 3
+    },
+    "DMSE324": {
+        "name": {
+            "ko": "영상처리및딥러닝",
+            "en": "IMAGE PROCESSING AND DEEP LEARNING"
+        },
+        "credit": 3
+    },
+    "DMSE325": {
+        "name": {
+            "ko": "자율주행시스템개론",
+            "en": "INTRODUCTION OF AUTONOMOUS MOBILITY SYSTEM"
+        },
+        "credit": 3
+    },
+    "DMSE326": {
+        "name": {
+            "ko": "센서데이터처리",
+            "en": "SENSOR DATA PROCESSING"
+        },
+        "credit": 3
+    },
+    "DMSE333": {
+        "name": {
+            "ko": "신뢰성공학",
+            "en": "RELIABILITY ENGINEERING"
+        },
+        "credit": 3
+    },
+    "DMSE335": {
+        "name": {
+            "ko": "인공신경망제어시스템",
+            "en": "NEURAL NETWORK CONTROL SYSTEM"
+        },
+        "credit": 3
+    },
+    "DMSE361": {
+        "name": {
+            "ko": "프롬프트엔지니어링",
+            "en": "PROMPT ENGINEERING"
+        },
+        "credit": 3
+    },
+    "DMSE363": {
+        "name": {
+            "ko": "인지인공지능",
+            "en": "COGNITIVE ARTIFICIAL INTELLIGENCE: CAMERA, LIDAR, RADAR, AND SENSOR FUSION"
+        },
+        "credit": 3
+    },
+    "DMSE411": {
+        "name": {
+            "ko": "인공지능모빌리티",
+            "en": "MOBILITY SYSTEMS WITH ARTIFICIAL INTELLIGENCE"
+        },
+        "credit": 3
+    },
+    "DMSE412": {
+        "name": {
+            "ko": "MaaS",
+            "en": "MOBILITY-AS-A-SERVICE"
+        },
+        "credit": 3
+    },
+    "DMSE423": {
+        "name": {
+            "ko": "자율주행통신시스템",
+            "en": "NETWORKING AND COMMUNICATION SYSTEMS"
+        },
+        "credit": 3
+    },
+    "DMSE425": {
+        "name": {
+            "ko": "이동로봇운행시스템",
+            "en": "AUTONOMOUS MOBILE ROBOT"
+        },
+        "credit": 3
+    },
+    "DMSE426": {
+        "name": {
+            "ko": "자율주행안전및보안",
+            "en": "SAFETY SYSTEM OF AUTONOMOUS MOBILITY"
+        },
+        "credit": 3
+    },
+    "DMSE432": {
+        "name": {
+            "ko": "스마트모빌리티시스템설계",
+            "en": "SMART MOBILITY SYSTEM DESIGN"
+        },
+        "credit": 3
+    },
+    "DMSE450": {
+        "name": {
+            "ko": "캡스톤디자인",
+            "en": "CAPSTONE DESIGN"
+        },
+        "credit": 1
+    },
+    "DMSE451": {
+        "name": {
+            "ko": "첨단모빌리티빅데이터PBL",
+            "en": "ADVANCED MOBILITY BIG-DATA PBL"
+        },
+        "credit": 3
+    },
+    "DMSE455": {
+        "name": {
+            "ko": "모빌리티현장실습Ⅰ",
+            "en": "MOBILITY INTERNSHIPⅠ"
+        },
+        "credit": 3
+    },
+    "DMSE456": {
+        "name": {
+            "ko": "모빌리티현장실습Ⅱ",
+            "en": "MOBILITY INTERNSHIPⅡ"
+        },
+        "credit": 3
+    },
+    "DMSE457": {
+        "name": {
+            "ko": "모빌리티현장실습Ⅲ",
+            "en": "MOBILITY INTERNSHIPⅢ"
+        },
+        "credit": 3
+    },
+    "DMSE458": {
+        "name": {
+            "ko": "모빌리티현장실습Ⅳ",
+            "en": "MOBILITY INTERNSHIPⅣ"
+        },
+        "credit": 3
+    },
+    "DMSE462": {
+        "name": {
+            "ko": "최적상태추정(칼만필터)",
+            "en": "OPTIMAL STATE ESTIMATION: PRINCIPLES AND APPLICATIONS OF THE KALMAN FILTER"
+        },
+        "credit": 3
+    },
+    "DPAD224": {
+        "name": {
+            "ko": "행정과리더십",
+            "en": "ADMINISTRATION AND LEADERSHIP"
+        },
+        "credit": 3
+    },
+    "ECOC411": {
+        "name": {
+            "ko": "에코업현장실습Ⅰ",
+            "en": "ECO-UP FIELD PRACTICUM I"
+        },
+        "credit": 3
+    },
+    "ECOC412": {
+        "name": {
+            "ko": "에코업현장실습Ⅱ",
+            "en": "ECO-UP FIELD PRACTICUM II"
+        },
+        "credit": 3
+    },
+    "ECON361": {
+        "name": {
+            "ko": "도시공공경제학",
+            "en": "URBAN ECONOMICS AND POLICY ANALYSIS"
+        },
+        "credit": 3
+    },
+    "ECON465": {
+        "name": {
+            "ko": "행동금융학",
+            "en": "BEHAVIORAL FINANCE"
+        },
+        "credit": 3
+    },
+    "ECOP340": {
+        "name": {
+            "ko": "[서비스러닝]지역환경과지속가능한성장",
+            "en": "[SERVICE LEARNING] REGIONAL ENVIRONMENT AND SUSTAINABLE GROWTH"
+        },
+        "credit": 3
+    },
+    "EDUC316": {
+        "name": {
+            "ko": "교육심리학현장연습",
+            "en": "PRACTICUM IN EDUCATIONAL PSYCHOLOGY"
+        },
+        "credit": 3
+    },
+    "EIEN415": {
+        "name": {
+            "ko": "전자공학캡스톤디자인Ⅰ",
+            "en": "ELECTRONICS ENGINEERING CAPSTONE DESIGNⅠ"
+        },
+        "credit": 3
+    },
+    "EIEN416": {
+        "name": {
+            "ko": "전자공학캡스톤디자인Ⅱ",
+            "en": "ELECTRONICS ENGINEERING CAPSTONE DESIGNⅡ"
+        },
+        "credit": 3
+    },
+    "ENGS231": {
+        "name": {
+            "ko": "디지털영어학입문",
+            "en": "INTRODUCTION TO DIGITAL ENGLISH LINGUISTICS"
+        },
+        "credit": 3
+    },
+    "ENGS232": {
+        "name": {
+            "ko": "영어와인공지능",
+            "en": "ENGLISH AND ARTIFICIAL INTELLIGENCE"
+        },
+        "credit": 3
+    },
+    "ENGS278": {
+        "name": {
+            "ko": "영어학습과디지털기술",
+            "en": "ENGLISH LANGUAGE LEARNING AND DIGITAL TECHNOLOGY"
+        },
+        "credit": 3
+    },
+    "ENGS322": {
+        "name": {
+            "ko": "실험영어학과데이터분석",
+            "en": "EXPERIMENTAL ENGLISH LINGUISTICS AND DATA ANALYSIS"
+        },
+        "credit": 3
+    },
+    "ENGS325": {
+        "name": {
+            "ko": "영어텍스트데이터분석실습",
+            "en": "ENGLISH TEXT DATA ANALYSIS PRACTICUM"
+        },
+        "credit": 3
+    },
+    "ENGY340": {
+        "name": {
+            "ko": "에너지반도체소자",
+            "en": "ENERGY SEMICONDUCTOR DEVICES"
+        },
+        "credit": 3
+    },
+    "ENGY341": {
+        "name": {
+            "ko": "융합생명공학Ⅱ",
+            "en": "INTERDISCIPLINARY BIOTECHNOLOGY II"
+        },
+        "credit": 3
+    },
+    "ENGY425": {
+        "name": {
+            "ko": "에너지고체물리",
+            "en": "SOLID-STATE PHYSICS FOR ENERGY"
+        },
+        "credit": 3
+    },
+    "GLKS401": {
+        "name": {
+            "ko": "GKS융합전공진로세미나",
+            "en": "GKS INTERDISCIPLINARY MAJOR CAREER SEMINAR"
+        },
+        "credit": 2
+    },
+    "GLOB264": {
+        "name": {
+            "ko": "혁신정책과기술사업화",
+            "en": "INNOVATION POLICY AND TECHNOLOGY COMMERCIALIZATION"
+        },
+        "credit": 3
+    },
+    "GLOB304": {
+        "name": {
+            "ko": "HR애널리틱스",
+            "en": "HR ANALYTICS"
+        },
+        "credit": 3
+    },
+    "GLOB315": {
+        "name": {
+            "ko": "회계데이터애널리틱스",
+            "en": "ACCOUNTING DATA ANALYTICS"
+        },
+        "credit": 3
+    },
+    "GLOB329": {
+        "name": {
+            "ko": "AI와금융",
+            "en": "AI AND FINANCE"
+        },
+        "credit": 3
+    },
+    "GLOB337": {
+        "name": {
+            "ko": "AI·소비자행동사회혁신프로젝트",
+            "en": "AI AND CONSUMER BEHAVIOR SOCIAL INNOVATION PROJECT"
+        },
+        "credit": 3
+    },
+    "GMES204": {
+        "name": {
+            "ko": "K콘텐츠와한류",
+            "en": "K-CONTENTS AND K-WAVE"
+        },
+        "credit": 3
+    },
+    "GMES205": {
+        "name": {
+            "ko": "엔터테인먼트비즈니스모델",
+            "en": "UNDERSTANDING ENTERTAINMENT BUSINESS MODEL"
+        },
+        "credit": 3
+    },
+    "GMES206": {
+        "name": {
+            "ko": "엔터테인먼트효과",
+            "en": "ENTERTAINMENT EFFECTS"
+        },
+        "credit": 3
+    },
+    "GMES401": {
+        "name": {
+            "ko": "AI콘텐츠프로덕션",
+            "en": "AI CONTENT PRODUCTION"
+        },
+        "credit": 3
+    },
+    "GSST054": {
+        "name": {
+            "ko": "단위로이해하는과학기술",
+            "en": "UNDERSTANDING SCIENCE AND TECHNOLOGY THROUGH UNITS"
+        },
+        "credit": 3
+    },
+    "HUSS005": {
+        "name": {
+            "ko": "인공지능기술과산업",
+            "en": "ARTIFICIAL INTELLIGENCE TECHNOLOGY AND INDUSTRY"
+        },
+        "credit": 3
+    },
+    "HUSS207": {
+        "name": {
+            "ko": "AI-Digital 콘텐츠와 문화분석",
+            "en": "AI-DIGITAL CONTENT AND CULTURAL ANALYSIS"
+        },
+        "credit": 3
+    },
+    "HUSS208": {
+        "name": {
+            "ko": "디지털인문학의실제:문학-역사데이터의수집과분석",
+            "en": "DIGITAL HUMANITIES IN PRACTICE: COLLECTING AND ANALYZING LITERARY AND HISTORICAL DATA"
+        },
+        "credit": 3
+    },
+    "HUSS209": {
+        "name": {
+            "ko": "인공지능 시대의 언어학입문",
+            "en": "INTRODUCTION TO LINGUISTICS IN THE AGE OF AI"
+        },
+        "credit": 3
+    },
+    "HUSS410": {
+        "name": {
+            "ko": "AI-Digital 사회혁신 창업디자인랩",
+            "en": "AI-DIGITAL SOCIAL INNOVATION STARTUP DESIGN LAB"
+        },
+        "credit": 3
+    },
+    "JAPN133": {
+        "name": {
+            "ko": "디지털인문학으로보는일본문화와사회",
+            "en": "JAPANESE CULTURE AND SOCIETY THROUGH DIGITAL HUMANITIES"
+        },
+        "credit": 3
+    },
+    "JMCO281": {
+        "name": {
+            "ko": "AI크리에이티브",
+            "en": "AI CREATIVE"
+        },
+        "credit": 3
+    },
+    "JURA108": {
+        "name": {
+            "ko": "한국법입문",
+            "en": "INTRODUCTION TO KOREAN LAW"
+        },
+        "credit": 3
+    },
+    "JURA109": {
+        "name": {
+            "ko": "분석적독해와LegalMind",
+            "en": "ANALYTICAL READING AND LEGAL MIND"
+        },
+        "credit": 3
+    },
+    "JURA238": {
+        "name": {
+            "ko": "기본권론",
+            "en": "THEORY OF FUNDAMENTAL RIGHTS"
+        },
+        "credit": 3
+    },
+    "JURA333": {
+        "name": {
+            "ko": "가족과법",
+            "en": "FAMILY AND LAW"
+        },
+        "credit": 3
+    },
+    "KFBT314": {
+        "name": {
+            "ko": "규제과학개론",
+            "en": "INTRODUCTION TO REGULATORY SCIENCE"
+        },
+        "credit": 3
+    },
+    "KUDS485": {
+        "name": {
+            "ko": "남북한위기관리론",
+            "en": "INTER-KOREAN CRISIS MANAGEMENT"
+        },
+        "credit": 3
+    },
+    "LESE230": {
+        "name": {
+            "ko": "기후변화와국제식량안보",
+            "en": "CLIMATE CHANGE AND GLOBAL FOOD SECURITY"
+        },
+        "credit": 3
+    },
+    "LESE318": {
+        "name": {
+            "ko": "실험경제학",
+            "en": "EXPERIMENTAL ECONOMICS"
+        },
+        "credit": 3
+    },
+    "LIFS368": {
+        "name": {
+            "ko": "발효식품학실험",
+            "en": "FERMENTED FOOD SCIENCE LABORATORY"
+        },
+        "credit": 2
+    },
+    "MEDI231": {
+        "name": {
+            "ko": "감염학",
+            "en": "INFECTIOUS DISEASES"
+        },
+        "credit": 2.5
+    },
+    "MEDI235": {
+        "name": {
+            "ko": "신장학",
+            "en": "NEPHROLOGY"
+        },
+        "credit": 2.5
+    },
+    "MOBI108": {
+        "name": {
+            "ko": "에너지시스템의이해",
+            "en": "UNDERSTANDING ENERGY SYSTEMS"
+        },
+        "credit": 3
+    },
+    "MOBI214": {
+        "name": {
+            "ko": "공업수학Ⅱ",
+            "en": "ENGINEERING MATHEMATICS II"
+        },
+        "credit": 3
+    },
+    "MOBI309": {
+        "name": {
+            "ko": "전기전자공학개론",
+            "en": "INTRODUCTION TO ELECTRICAL ENGINEERING"
+        },
+        "credit": 3
+    },
+    "MOBI310": {
+        "name": {
+            "ko": "자동제어",
+            "en": "AUTOMATIC CONTROL"
+        },
+        "credit": 3
+    },
+    "MOBI311": {
+        "name": {
+            "ko": "센서이론및신호처리I",
+            "en": "SENSOR THEORY AND SIGNAL PROCESSING I"
+        },
+        "credit": 3
+    },
+    "MOBI312": {
+        "name": {
+            "ko": "지능형 모빌리티",
+            "en": "INTELLIGENT MOBILITY"
+        },
+        "credit": 3
+    },
+    "MOBI313": {
+        "name": {
+            "ko": "스마트에너지 실험및실습I",
+            "en": "SMART ENERGY EXPERIMENTS AND PRACTICE I"
+        },
+        "credit": 3
+    },
+    "MOBI314": {
+        "name": {
+            "ko": "수소연료전지공학",
+            "en": "HYDROGEN FUEL CELL ENGINEERING"
+        },
+        "credit": 3
+    },
+    "MOBI401": {
+        "name": {
+            "ko": "스마트모빌리티학부논문연구",
+            "en": "UNDERGRADUATE THESIS RESEARCH IN SMART MOBILITY"
+        },
+        "credit": 3
+    },
+    "MOBI402": {
+        "name": {
+            "ko": "스마트모빌리티 메카트로닉스",
+            "en": "SMART MOBILITY MECHATRONICS"
+        },
+        "credit": 3
+    },
+    "MOBI403": {
+        "name": {
+            "ko": "센서이론및신호처리Ⅱ",
+            "en": "SENSOR THEORY AND SIGNAL PROCESSING II"
+        },
+        "credit": 3
+    },
+    "MOBI404": {
+        "name": {
+            "ko": "스마트에너지실험및실습Ⅱ",
+            "en": "SMART ENERGY EXPERIMENTS AND PRACTICE II"
+        },
+        "credit": 3
+    },
+    "MOBI405": {
+        "name": {
+            "ko": "스마트모빌리티경영학",
+            "en": "SMART MOBILITY MANAGEMENT"
+        },
+        "credit": 3
+    },
+    "NMCH250": {
+        "name": {
+            "ko": "화학수학및AI기초",
+            "en": "CHEMICAL MATHEMATICS & AI FOUNDATIONS"
+        },
+        "credit": 3
+    },
+    "NMCH251": {
+        "name": {
+            "ko": "화학을 위한 파이썬",
+            "en": "PYTHON FOR CHEMISTRY"
+        },
+        "credit": 3
+    },
+    "NMCH252": {
+        "name": {
+            "ko": "소재인포매틱스개론",
+            "en": "INTRODUCTION TO MATERIALS INFORMATICS"
+        },
+        "credit": 3
+    },
+    "NMCH253": {
+        "name": {
+            "ko": "기기분석및AI활용데이터분석Ⅰ",
+            "en": "INSTRUMENTAL ANALYSIS & AI-BASED DATA ANALYSIS I"
+        },
+        "credit": 3
+    },
+    "NMCH254": {
+        "name": {
+            "ko": "기기분석및AI활용데이터분석Ⅱ",
+            "en": "INSTRUMENTAL ANALYSIS & AI-BASED DATA ANALYSIS II"
+        },
+        "credit": 3
+    },
+    "NMCH351": {
+        "name": {
+            "ko": "AI기반에너지소재프로젝트Ⅰ",
+            "en": "AI-BASED ENERGY MATERIALS PROJECT I"
+        },
+        "credit": 1
+    },
+    "NMCH352": {
+        "name": {
+            "ko": "AI기반에너지소재프로젝트Ⅱ",
+            "en": "AI-BASED ENERGY MATERIALS PROJECT II"
+        },
+        "credit": 1
+    },
+    "NMCH354": {
+        "name": {
+            "ko": "오픈소스AI케미스트리툴킷마스터",
+            "en": "OPEN SOURCE AI CHEMISTRY TOOLKIT MASTER"
+        },
+        "credit": 3
+    },
+    "NMCH355": {
+        "name": {
+            "ko": "전기화학Ⅰ",
+            "en": "ELECTROCHEMISTRY I"
+        },
+        "credit": 3
+    },
+    "NMCH356": {
+        "name": {
+            "ko": "전기화학Ⅱ",
+            "en": "ELECTROCHEMISTRY II"
+        },
+        "credit": 3
+    },
+    "NMCH453": {
+        "name": {
+            "ko": "AI기반에너지소재캡스톤디자인Ⅰ",
+            "en": "AI-BASED ENERGY MATERIALS CAPSTONE DESIGN I"
+        },
+        "credit": 1
+    },
+    "NMCH454": {
+        "name": {
+            "ko": "AI기반에너지소재캡스톤디자인Ⅱ",
+            "en": "AI-BASED ENERGY MATERIALS CAPSTONE DESIGN II"
+        },
+        "credit": 1
+    },
+    "NMCH455": {
+        "name": {
+            "ko": "무기화학데이터분석",
+            "en": "INORGANIC CHEMISTRY DATA ANALYSIS"
+        },
+        "credit": 3
+    },
+    "NRSG267": {
+        "name": {
+            "ko": "기본간호학실습Ⅰ",
+            "en": "FUNDAMENTALS OF NURSING PRACTICUM I"
+        },
+        "credit": 1
+    },
+    "NRSG392": {
+        "name": {
+            "ko": "만성질환과안전임상사례",
+            "en": "CHRONIC DISEASE AND CLINICAL SAFETY CASES"
+        },
+        "credit": 1
+    },
+    "PAPP247": {
+        "name": {
+            "ko": "행정의이해와논리적사고",
+            "en": "UNDERSTANDING PUBLIC ADMINISTRATION AND LOGICAL THINKING"
+        },
+        "credit": 3
+    },
+    "PHAR316": {
+        "name": {
+            "ko": "병태생리학",
+            "en": "PATHOPHYSIOLOGY"
+        },
+        "credit": 3
+    },
+    "POLI394": {
+        "name": {
+            "ko": "지역불평등의정치",
+            "en": "POLITICS OF REGIONAL INEQUALITY"
+        },
+        "credit": 3
+    },
+    "PSYC225": {
+        "name": {
+            "ko": "인공지능의심리학",
+            "en": "PSYCHOLOGY OF ARTIFICIAL INTELLIGENCE"
+        },
+        "credit": 1.5
+    },
+    "PSYC279": {
+        "name": {
+            "ko": "자연지능의계산신경과학",
+            "en": "COMPUTATIONAL MODELING OF NATURAL INTELLIGENCE"
+        },
+        "credit": 1.5
+    },
+    "PSYC317": {
+        "name": {
+            "ko": "성격의수준과영역",
+            "en": "LEVELS AND DOMAINS OF PERSONALITY"
+        },
+        "credit": 1.5
+    },
+    "PSYC319": {
+        "name": {
+            "ko": "AI기법을이용한인간행동과마음의탐구",
+            "en": "HUMAN BEHAVIOR ANDMIND BASED ON AI APPROACH"
+        },
+        "credit": 1.5
+    },
+    "PSYC320": {
+        "name": {
+            "ko": "동기의뇌신경과학",
+            "en": "BEHAVIORAL NEUROSCIENC OF MOTIVATION"
+        },
+        "credit": 1.5
+    },
+    "PSYC334": {
+        "name": {
+            "ko": "상담및심리치료이론",
+            "en": "THEORIES OF COUNSELING AND PSYCHOTHERAPY"
+        },
+        "credit": 1.5
+    },
+    "PSYC336": {
+        "name": {
+            "ko": "성격의측정과활용",
+            "en": "ASSESSMENT AND APPLICATION OF PERSONALITY"
+        },
+        "credit": 1.5
+    },
+    "PSYC337": {
+        "name": {
+            "ko": "정서와정신건강",
+            "en": "EMOTIONS IN MENTAL HEALTH"
+        },
+        "credit": 1.5
+    },
+    "PSYC338": {
+        "name": {
+            "ko": "정서의뇌신경과학",
+            "en": "BEHAVIORAL NEUROSCIENCE OF EMOTION"
+        },
+        "credit": 1.5
+    },
+    "PSYC339": {
+        "name": {
+            "ko": "빈곤의심리학",
+            "en": "PSYCHOLOGY OF POVERTY"
+        },
+        "credit": 1.5
+    },
+    "PSYC340": {
+        "name": {
+            "ko": "약물과인간사회",
+            "en": "DRUGS AND HUMAN SOCIETY"
+        },
+        "credit": 1.5
+    },
+    "PSYC346": {
+        "name": {
+            "ko": "진로발달의평가",
+            "en": "ASSESSMENT OF CAREER DEVELOPMENT"
+        },
+        "credit": 1.5
+    },
+    "PSYC350": {
+        "name": {
+            "ko": "창의디자인",
+            "en": "CREATIVE DESIGN"
+        },
+        "credit": 1.5
+    },
+    "PSYC358": {
+        "name": {
+            "ko": "선택의뇌과학",
+            "en": "DECISION NEUROSCIENCE"
+        },
+        "credit": 1.5
+    },
+    "PSYC360": {
+        "name": {
+            "ko": "행동경제학",
+            "en": "BEHAVIORAL ECONOMICS"
+        },
+        "credit": 1.5
+    },
+    "PSYC370": {
+        "name": {
+            "ko": "자기와정체성",
+            "en": "SELF AND IDENTITY"
+        },
+        "credit": 1.5
+    },
+    "PSYC371": {
+        "name": {
+            "ko": "문화의형성과이해",
+            "en": "UNDERSTANDING CULTURE AND CULTURAL EVOLUTION"
+        },
+        "credit": 1.5
+    },
+    "PSYC372": {
+        "name": {
+            "ko": "문화의적응과교류",
+            "en": "CULTURAL ADJUSTMENT AND EXCHANGE"
+        },
+        "credit": 1.5
+    },
+    "PSYC373": {
+        "name": {
+            "ko": "인간관계의이해",
+            "en": "UNDERSTANDING HUMAN RELATIONSHIPS"
+        },
+        "credit": 1.5
+    },
+    "PSYC377": {
+        "name": {
+            "ko": "행동치료",
+            "en": "BEHAVIOR TREATMENT"
+        },
+        "credit": 1.5
+    },
+    "PSYC379": {
+        "name": {
+            "ko": "성격장애",
+            "en": "PERSONALITY DISORDER"
+        },
+        "credit": 1.5
+    },
+    "PSYC390": {
+        "name": {
+            "ko": "인간의비합리성",
+            "en": "HUMAN IRRATIONALITY"
+        },
+        "credit": 1.5
+    },
+    "PSYC393": {
+        "name": {
+            "ko": "정서의이해",
+            "en": "UNDERSTANDING EMOTIONS"
+        },
+        "credit": 1.5
+    },
+    "PSYC394": {
+        "name": {
+            "ko": "정서와관계",
+            "en": "EMOTIONS IN RELATIONAL CONTEXT"
+        },
+        "credit": 1.5
+    },
+    "PSYC397": {
+        "name": {
+            "ko": "일의동기와 수행의 심리학",
+            "en": "Psychology of Work Motivation and Performance"
+        },
+        "credit": 3
+    },
+    "PSYC437": {
+        "name": {
+            "ko": "예술심리학",
+            "en": "PSYCHOLOGY OF ART"
+        },
+        "credit": 1.5
+    },
+    "PSYC468": {
+        "name": {
+            "ko": "한국인의심리의식특성",
+            "en": "KOREAN CULTURAL CHARACTERISTICS"
+        },
+        "credit": 1.5
+    },
+    "PSYC481": {
+        "name": {
+            "ko": "뇌기능연구기법",
+            "en": "RESEARCH METHODS FOR BRAIN FUNCTION"
+        },
+        "credit": 1.5
+    },
+    "PSYC483": {
+        "name": {
+            "ko": "인간의동기",
+            "en": "HUMAN MOTIVATION"
+        },
+        "credit": 1.5
+    },
+    "PSYC495": {
+        "name": {
+            "ko": "윤리와기술",
+            "en": "ETHICS OF TECHNOLOGY"
+        },
+        "credit": 1.5
+    },
+    "PSYC496": {
+        "name": {
+            "ko": "공감의기술",
+            "en": "THE ART OF EMPATHY"
+        },
+        "credit": 1.5
+    },
+    "PSYC498": {
+        "name": {
+            "ko": "현대사회의진로적응성",
+            "en": "CAREER ADAPTABILITY IN CONTEMPORARY SOCIETY"
+        },
+        "credit": 1.5
+    },
+    "PUBS278": {
+        "name": {
+            "ko": "글로벌사회학",
+            "en": "GLOBAL SOCIOLOGY"
+        },
+        "credit": 3
+    },
+    "PUBS386": {
+        "name": {
+            "ko": "재난의사회학",
+            "en": "SOCIOLOGY OF DISASTERS"
+        },
+        "credit": 3
+    },
+    "PUBS387": {
+        "name": {
+            "ko": "건강과의료의사회학",
+            "en": "SOCIOLOGY OF HEALTH AND HEALTH CARE"
+        },
+        "credit": 3
+    },
+    "SLSC292": {
+        "name": {
+            "ko": "세계소통을위한영어발음",
+            "en": "ENGLISH PRONUNCIATION FOR GLOBAL COMMUNICATION"
+        },
+        "credit": 2
+    },
+    "SLSC293": {
+        "name": {
+            "ko": "실전한국어Ⅰ",
+            "en": "PRACTICAL KOREANⅠ"
+        },
+        "credit": 2
+    },
+    "SLSC294": {
+        "name": {
+            "ko": "실전한국어Ⅱ",
+            "en": "PRACTICAL KOREANⅡ"
+        },
+        "credit": 2
+    },
+    "SLSC295": {
+        "name": {
+            "ko": "한국어듣기Ⅰ",
+            "en": "KOREAN LISTENINGⅠ"
+        },
+        "credit": 2
+    },
+    "SLSC296": {
+        "name": {
+            "ko": "한국어듣기Ⅱ",
+            "en": "KOREAN LISTENINGⅡ"
+        },
+        "credit": 2
+    },
+    "SLSC297": {
+        "name": {
+            "ko": "한국어문법Ⅰ",
+            "en": "KOREAN GRAMMARⅠ"
+        },
+        "credit": 2
+    },
+    "SLSC298": {
+        "name": {
+            "ko": "한국어문법Ⅱ",
+            "en": "KOREAN GRAMMARⅡ"
+        },
+        "credit": 2
+    },
+    "SLSC299": {
+        "name": {
+            "ko": "한국어말하기Ⅰ",
+            "en": "KOREAN SPEAKING I"
+        },
+        "credit": 3
+    },
+    "SLSC300": {
+        "name": {
+            "ko": "한국어쓰기Ⅰ",
+            "en": "KOREAN WRITING I"
+        },
+        "credit": 3
+    },
+    "SLSC301": {
+        "name": {
+            "ko": "한국어어휘·문법Ⅰ",
+            "en": "KOREAN VOCABULARY AND GRAMMAR I"
+        },
+        "credit": 2
+    },
+    "SLSC302": {
+        "name": {
+            "ko": "한국어말하기Ⅱ",
+            "en": "KOREAN SPEAKINGⅡ"
+        },
+        "credit": 3
+    },
+    "SLSC303": {
+        "name": {
+            "ko": "한국어쓰기Ⅱ",
+            "en": "KOREAN WRITINGⅡ"
+        },
+        "credit": 3
+    },
+    "SLSC304": {
+        "name": {
+            "ko": "한국어어휘·문법Ⅱ",
+            "en": "KOREAN VOCABULARY AND GRAMMAR II"
+        },
+        "credit": 2
+    },
+    "SLSC305": {
+        "name": {
+            "ko": "한국어말하기Ⅲ",
+            "en": "KOREAN SPEAKINGⅢ"
+        },
+        "credit": 3
+    },
+    "SLSC306": {
+        "name": {
+            "ko": "한국어쓰기Ⅲ",
+            "en": "KOREAN WRITING III"
+        },
+        "credit": 3
+    },
+    "SLSC307": {
+        "name": {
+            "ko": "한국어듣기Ⅲ",
+            "en": "KOREAN LISTENING III"
+        },
+        "credit": 2
+    },
+    "SLSC308": {
+        "name": {
+            "ko": "한국어어휘·문법Ⅲ",
+            "en": "KOREAN VOCABULARY AND GRAMMAR III"
+        },
+        "credit": 2
+    },
+    "SMCI224": {
+        "name": {
+            "ko": "도시빅데이터응용",
+            "en": "URBAN BIG DATA APPLICATIONS"
+        },
+        "credit": 3
+    },
+    "SMEC004": {
+        "name": {
+            "ko": "에코업현장실습Ⅰ",
+            "en": "ECO-UP FIELD PRACTICUM I"
+        },
+        "credit": 3
+    },
+    "SMEC005": {
+        "name": {
+            "ko": "에코업현장실습Ⅱ",
+            "en": "ECO-UP FIELD PRACTICUM II"
+        },
+        "credit": 3
+    },
+    "SMEC006": {
+        "name": {
+            "ko": "에코업글로벌현장학습Ⅰ",
+            "en": "ECO-UP GLOBAL FIELD STUDY I"
+        },
+        "credit": 3
+    },
+    "SMEC007": {
+        "name": {
+            "ko": "에코업글로벌현장학습Ⅱ",
+            "en": "ECO-UP GLOBAL FIELD STUDY II"
+        },
+        "credit": 3
+    },
+    "SMEC206": {
+        "name": {
+            "ko": "에코스마트시티개론",
+            "en": "INTRODUCTION TO ECO-SMART CITIES"
+        },
+        "credit": 3
+    },
+    "SMEC211": {
+        "name": {
+            "ko": "ESG와환경기술",
+            "en": "ESG AND ENVIRONMENTAL TECHNOLOGY"
+        },
+        "credit": 3
+    },
+    "SMEC213": {
+        "name": {
+            "ko": "수질관리",
+            "en": "WATER QUALITY MANAGEMENT"
+        },
+        "credit": 3
+    },
+    "SMEC215": {
+        "name": {
+            "ko": "프롬프트엔지니어링",
+            "en": "PROMPT ENGINEERING"
+        },
+        "credit": 3
+    },
+    "SMEC216": {
+        "name": {
+            "ko": "에코업드론공간정보구축",
+            "en": "ECO-UP DRONE-BASED GEOSPATIAL DATA DEVELOPMENT"
+        },
+        "credit": 3
+    },
+    "SMEC217": {
+        "name": {
+            "ko": "에너지신기술",
+            "en": "EMERGING ENERGY TECHNOLOGIES"
+        },
+        "credit": 3
+    },
+    "SMEC306": {
+        "name": {
+            "ko": "에코업창업입문및실무",
+            "en": "INTRODUCTION TO ECO-UP ENTREPRENEURSHIP AND PRACTICE"
+        },
+        "credit": 3
+    },
+    "SMEC309": {
+        "name": {
+            "ko": "도시물순환시스템공학",
+            "en": "URBAN WATER CYCLE SYSTEMS ENGINEERING"
+        },
+        "credit": 3
+    },
+    "SMEC316": {
+        "name": {
+            "ko": "지속가능물보전PBL1",
+            "en": "SUSTAINABLE WATER CONSERVATION PBL 1"
+        },
+        "credit": 3
+    },
+    "SMEC317": {
+        "name": {
+            "ko": "에코업건설재료공학",
+            "en": "ECO-UP CONSTRUCTION MATERIALS ENGINEERING"
+        },
+        "credit": 3
+    },
+    "SMEC319": {
+        "name": {
+            "ko": "에코폐기물관리",
+            "en": "ECOLOGICAL WASTE MANAGEMENT"
+        },
+        "credit": 3
+    },
+    "SMEC321": {
+        "name": {
+            "ko": "에코환경모델링및실습",
+            "en": "ECO-ENVIRONMENTAL MODELING AND PRACTICE"
+        },
+        "credit": 3
+    },
+    "SMEC406": {
+        "name": {
+            "ko": "환경영향평가",
+            "en": "ENVIRONMENTAL IMPACT ASSESSMENT"
+        },
+        "credit": 3
+    },
+    "SMEC407": {
+        "name": {
+            "ko": "지속가능물보전PBL2",
+            "en": "SUSTAINABLE WATER CONSERVATION PBL 2"
+        },
+        "credit": 3
+    },
+    "SMEC410": {
+        "name": {
+            "ko": "ECO엔지니어링실무",
+            "en": "ECO ENGINEERING PRACTICE"
+        },
+        "credit": 3
+    },
+    "SPAN406": {
+        "name": {
+            "ko": "디지털시대의스페인어화용론",
+            "en": "SPANISH PRAGMATICS IN THE DIGITAL ERA"
+        },
+        "credit": 3
+    },
+    "SPGS340": {
+        "name": {
+            "ko": "디지털교육",
+            "en": "DIGITAL EDUCATION"
+        },
+        "credit": 2
+    },
+    "SPGS341": {
+        "name": {
+            "ko": "소상공인을위한창업실무와정책활용전략",
+            "en": "SMALL BUSINESS START-UP"
+        },
+        "credit": 3
+    },
+    "SPGS342": {
+        "name": {
+            "ko": "셰익스피어로세상읽기",
+            "en": "UNDERSTANDING WORLD THROUGH SHAKESPEARE"
+        },
+        "credit": 3
+    },
+    "SPGS344": {
+        "name": {
+            "ko": "한국문화속으로:유학생과함께하는문화탐방",
+            "en": "EXPLORING KOREAN CULTURE: A CULTURAL JOURNEY WITH INTERNATIONAL STUDENTS"
+        },
+        "credit": 3
+    },
+    "SPGS345": {
+        "name": {
+            "ko": "자기이해와학습전략",
+            "en": "SELF-UNDERSTANDING AND LEARNING STRATEGY"
+        },
+        "credit": 1
+    },
+    "SPGS346": {
+        "name": {
+            "ko": "인구위기와지역의대응",
+            "en": "DEMOGRAPHIC CRISIS AND MUNICIPAL RESPONSES"
+        },
+        "credit": 3
+    },
+    "SPGS347": {
+        "name": {
+            "ko": "연극의이해",
+            "en": "UNDERSTANDING THEATRE"
+        },
+        "credit": 3
+    },
+    "SPGS348": {
+        "name": {
+            "ko": "유럽문학과사유",
+            "en": "EUROPEAN LITERATURE AND THOUGHT"
+        },
+        "credit": 3
+    },
+    "SPGS349": {
+        "name": {
+            "ko": "AI와미래인문학으로의초대",
+            "en": "AN INVITATION TO AI AND THE FUTURE OF HUMANITIES"
+        },
+        "credit": 3
+    },
+    "SPGS350": {
+        "name": {
+            "ko": "에코업CO-WEEK ACADEMYⅣ",
+            "en": "ECOUP CO-WEEK ACADEMYⅣ"
+        },
+        "credit": 1
+    },
+    "SPGS351": {
+        "name": {
+            "ko": "자유·정의·진리의 여정",
+            "en": "A JOURNEY TO LIBERTAS, JUSTITIA & VERITAS"
+        },
+        "credit": 1
+    },
+    "SPGS352": {
+        "name": {
+            "ko": "공유경제와 기술혁신",
+            "en": "SHARING ECONOMY & TECHNOLOGICAL INNOVATION"
+        },
+        "credit": 3
+    },
+    "SPGS353": {
+        "name": {
+            "ko": "생명과 죽음",
+            "en": "HUMANITIES OF LIFE AND DEATH"
+        },
+        "credit": 3
+    },
+    "SPGS354": {
+        "name": {
+            "ko": "생성형 AI를 활용한 1인 창업 실무",
+            "en": "GENERATIVE AI-DRIVEN SOLO ENTREPRENEURSHIP PRACTICE"
+        },
+        "credit": 3
+    },
+    "SPGS355": {
+        "name": {
+            "ko": "영상문화예술과트렌드",
+            "en": "VIDEO CULTURE, ARTS AND TRENDS"
+        },
+        "credit": 3
+    },
+    "SPGS356": {
+        "name": {
+            "ko": "AI융합진로개척프로젝트",
+            "en": "AI-INTEGRATED CAREER PIONEERING PROJECT"
+        },
+        "credit": 3
+    },
+    "SPOB417": {
+        "name": {
+            "ko": "실무연계스포츠산업현장실습",
+            "en": "ON-THE-JOB TRAINING IN THE SPORTS INDUSTRY"
+        },
+        "credit": 3
+    },
+    "SPOB418": {
+        "name": {
+            "ko": "인턴연계스포츠산업현장실습",
+            "en": "INTERN-LINKED SPORTS INDUSTRY FIELD TRAINING"
+        },
+        "credit": 6
+    },
+    "SPOB419": {
+        "name": {
+            "ko": "산학연계스포츠산업현장실습",
+            "en": "INDUSTRY-ACADEMIA-LINKED SPORTS INDUSTRY FIELD TRAINING"
+        },
+        "credit": 3
+    },
+    "SPOS416": {
+        "name": {
+            "ko": "산학연계스포츠과학현장실습",
+            "en": "INDUSTRY-ACADEMIA-LINKED SPORTS SCIENCE FIELD TRAINING"
+        },
+        "credit": 3
+    },
+    "SPOS417": {
+        "name": {
+            "ko": "실무연계스포츠과학현장실습",
+            "en": "WORKING-LEVEL SPORTS SCIENCE FIELD TRAINING"
+        },
+        "credit": 3
+    },
+    "SPOS418": {
+        "name": {
+            "ko": "인턴연계스포츠과학현장실습",
+            "en": "INTERNATIONAL SPORTS SCIENCE FIELD TRAINING"
+        },
+        "credit": 6
+    },
+    "STIT372": {
+        "name": {
+            "ko": "공급사슬표준화전략",
+            "en": "SUPPLY CHAIN STANDARDIZATION STRATEGY"
+        },
+        "credit": 3
+    },
+    "THEE301": {
+        "name": {
+            "ko": "기술교육론",
+            "en": "TECHNOLOGY EDUCATION"
+        },
+        "credit": 3
+    },
+    "THEE401": {
+        "name": {
+            "ko": "제조기술및실습",
+            "en": "MANUFACTURING TECHNOLOGY AND PRACTICE"
+        },
+        "credit": 3
+    },
+    "THEE402": {
+        "name": {
+            "ko": "수송기술",
+            "en": "TRANSPORTATION TECHNOLOGY"
+        },
+        "credit": 3
+    },
+    "UNIV020": {
+        "name": {
+            "ko": "SW프로그래밍의기초",
+            "en": "SW PROGRAMMING BASICS"
+        },
+        "credit": 3
+    },
+    "UNIV021": {
+        "name": {
+            "ko": "데이터과학과인공지능",
+            "en": "DATA SCIENCE AND ARTIFICIAL INTELLIGENCE"
+        },
+        "credit": 3
+    },
+    "UNIV040": {
+        "name": {
+            "ko": "생명과학의세계",
+            "en": "THE WORLD OF LIFE SCIENCES"
+        },
+        "credit": 3
+    },
+    "UNIV508": {
+        "name": {
+            "ko": "인공지능윤리와안전",
+            "en": "AI ETHICS AND SAFETY"
+        },
+        "credit": 3
+    },
+    "UNIV511": {
+        "name": {
+            "ko": "지속가능성,이론과적용",
+            "en": "SUSTAINABILITY, THEORY AND APPLICATION"
+        },
+        "credit": 3
+    },
+    "UNIV512": {
+        "name": {
+            "ko": "스타트업법률",
+            "en": "STARTUP LAW"
+        },
+        "credit": 3
+    },
+    "UNIV518": {
+        "name": {
+            "ko": "자유·정의·진리의여정",
+            "en": "A JOURNEY TO LIBERTAS, JUSTITIA & VERITAS"
+        },
+        "credit": 1
+    },
+    "UNIV525": {
+        "name": {
+            "ko": "고령사회에대한다학제적이해",
+            "en": "MULTIDISCIPLINARY UNDERSTANDING OF AN AGING SOCIETY"
+        },
+        "credit": 3
+    },
+    "UNIV529": {
+        "name": {
+            "ko": "이태석리더십과세계시민교육",
+            "en": "LEE TAE SEOK LEADERSHIP AND GLOBAL CITIZENSHIP EDUCATION"
+        },
+        "credit": 3
     }
 }
