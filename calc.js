@@ -1633,38 +1633,32 @@ function calculateDeckStats(deckId) {
         gradeDistribution[grade] = 0;
     });
 
-    // 각 학년의 각 학기를 순회
-    Object.keys(decks[deckId].years).forEach(year => {
-        const yearData = decks[deckId].years[year];
-        Object.keys(yearData).forEach(semester => {
-            const courses = yearData[semester];
-            courses.forEach(course => {
-                const credit = parseFloat(course.credit) || 0;
-                const grade = course.grade;
-                const isMajor = course.isMajor === true;
+    // 성적 분포와 상세 목록은 원래의 수강 기록을 표시한다.
+    const records = getDeckCourseRecords(decks[deckId]);
+    records.forEach(course => {
+        if (gradeDistribution.hasOwnProperty(course.grade)) gradeDistribution[course.grade]++;
+    });
 
-                // 총 학점 계산
-                totalCredits += credit;
+    getEffectiveDeckCourses(records).forEach(course => {
+        const credit = parseFloat(course.credit) || 0;
+        const grade = course.grade;
+        const isMajor = course.isMajor === true;
 
-                // 성적 분포 계산
-                if (grade && gradeDistribution.hasOwnProperty(grade)) {
-                    gradeDistribution[grade]++;
-                }
+        // 총 학점 계산
+        totalCredits += credit;
 
-                // 평점 계산 (P/NP 제외)
-                if (grade && gradeSystem[grade] !== undefined) {
-                    const gradePoint = gradeSystem[grade];
-                    totalGradePoints += gradePoint * credit;
-                    totalGradedCredits += credit;
+        // 평점 계산 (P/NP 제외)
+        if (grade && gradeSystem[grade] !== undefined) {
+            const gradePoint = gradeSystem[grade];
+            totalGradePoints += gradePoint * credit;
+            totalGradedCredits += credit;
 
-                    // 전공 평점 계산
-                    if (isMajor) {
-                        majorGradePoints += gradePoint * credit;
-                        majorGradedCredits += credit;
-                    }
-                }
-            });
-        });
+            // 전공 평점 계산
+            if (isMajor) {
+                majorGradePoints += gradePoint * credit;
+                majorGradedCredits += credit;
+            }
+        }
     });
 
     return {
@@ -1996,19 +1990,8 @@ function updateRequirementsChart(containerId, deckId) {
     }
     
     // 덱의 과목 데이터 수집
-    const deckCourses = [];
-    if (decks[deckId].years) {
-        Object.keys(decks[deckId].years).forEach(year => {
-            const yearData = decks[deckId].years[year];
-            Object.keys(yearData).forEach(semester => {
-                const courses = yearData[semester];
-                courses.forEach(course => {
-                    deckCourses.push(course);
-                });
-            });
-        });
-    }
-    
+    const deckCourses = getEffectiveDeckCourses(getDeckCourseRecords(decks[deckId]));
+
     // 각 전공별로 졸업요건 진행률 계산
     decks[deckId].majorSelections.forEach((selection, index) => {
         const majorDiv = selection.majorDiv;
@@ -4049,21 +4032,35 @@ document.addEventListener('DOMContentLoaded', function () {
     updateAllTexts();
 });
 
+// 원본 수강 기록은 그대로 두고, 집계에 사용할 카드만 고른다.
+function selectRetakeCourses(records, getCode, getGrade) {
+    const selected = [];
+    for (const record of records) {
+        const code = getCode(record);
+        const index = selected.findIndex(previous => code && isEqualCourse(getCode(previous), code));
+        if (index >= 0) {
+            const previousGrade = getGrade(selected[index]);
+            const grade = getGrade(record);
+            // 계획 과목이 기존 성적을 덮지 않도록 하고, 평점끼리는 높은 쪽을 유지한다.
+            if ((!grade && previousGrade) || gradeSystem[previousGrade] > gradeSystem[grade]) continue;
+            selected.splice(index, 1);
+        }
+        selected.push(record);
+    }
+    return selected;
+}
+
+function getDeckCourseRecords(deck) {
+    return Object.values(deck.years || {}).flatMap(year => Object.values(year).flat());
+}
+
+function getEffectiveDeckCourses(records) {
+    return selectRetakeCourses(records, course => course.code, course => course.grade);
+}
+
 function getTakenCourses() {
-    const takenCourses = [];
-    const allCourses = document.getElementById('semester-grid-container').querySelectorAll('.taken-course');
-    allCourses.forEach(course => {
-        const courseCode = course.dataset.courseCode;
-        takenCourses.some((addedCourse, index) => {
-            const equals = isEqualCourse(addedCourse.dataset.courseCode, courseCode);
-            if (!equals) return false; // 같지 않은 과목이라면 넘기기
-            // 같은 과목이라면 이전 걸 제거하기
-            takenCourses.splice(index, 1);
-            return true;
-        });
-        takenCourses.push(course);
-    });
-    return takenCourses;
+    const cards = document.getElementById('semester-grid-container').querySelectorAll('.taken-course');
+    return selectRetakeCourses(cards, card => card.dataset.courseCode, card => card.dataset.grade);
 }
 
 function createDeptDropdown(majorDiv, selectedYear, selectedDeptCd) {
