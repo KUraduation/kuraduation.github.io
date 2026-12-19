@@ -179,7 +179,7 @@ const translations = {
         "retakeEffect": "개선 효과",
         "noRetakeCourses": "재수강 대상 과목이 없습니다.",
         "retakeSummary": "재수강 요약",
-        "retakeInstructions": "재수강 후 예상 성적을 입력하면 목표 평점 달성 가능성을 계산합니다.",
+        "retakeInstructions": "이 덱에 기록된 성적을 기준으로 첫 재수강은 A, 두 번째부터는 B+까지 선택할 수 있습니다. 이전 성적과 예상 성적 중 높은 쪽을 반영합니다.",
         "saveRetakeChanges": "재수강 변경사항 저장",
         "retakeChangesSaved": "재수강 변경사항이 저장되었습니다.",
     },
@@ -261,7 +261,7 @@ const translations = {
         "retakeEffect": "Improvement",
         "noRetakeCourses": "No retake courses available.",
         "retakeSummary": "Retake Summary",
-        "retakeInstructions": "Enter your expected grade after retaking the course to calculate the likelihood of achieving your target GPA.",
+        "retakeInstructions": "Based on the graded attempts in this deck, the first retake is capped at A and later retakes at B+. The higher of the existing and projected grades counts.",
         "saveRetakeChanges": "Save Retake Changes",
         "retakeChangesSaved": "Retake changes have been saved.",
       
@@ -372,7 +372,7 @@ const translations = {
         "retakeEffect": "Retake Effect",
         "noRetakeCourses": "No retake courses available.",
         "retakeSummary": "Retake Summary",
-        "retakeInstructions": "Enter your expected grade after retaking the course to calculate the likelihood of achieving your target GPA.",
+        "retakeInstructions": "Based on the graded attempts in this deck, the first retake is capped at A and later retakes at B+. The higher of the existing and projected grades counts.",
         "saveRetakeChanges": "Save Retake Changes",
         "retakeChangesSaved": "Retake changes have been saved.",
     }
@@ -5112,13 +5112,12 @@ function getSemesterPlans() {
 function calculateRequiredGpa() {
     const targetGpa = parseFloat(document.getElementById('target-gpa-input').value);
     const totalRemainingCredits = parseInt(document.getElementById('total-remaining-credits').value);
-    const currentCredit = parseFloat(document.getElementById('current-credit').textContent);
-    const currentGpa = parseFloat(document.getElementById('overall-gpa').textContent);
+    const { currentCredit, currentGradePoints, hasGradedCourses } = getGpaGoalBaseline();
     
     const resultElement = document.getElementById('required-gpa-result');
     
     // 유효성 검사
-    if (isNaN(targetGpa) || isNaN(totalRemainingCredits) || isNaN(currentCredit) || isNaN(currentGpa)) {
+    if (isNaN(targetGpa) || isNaN(totalRemainingCredits) || !hasGradedCourses) {
         resultElement.textContent = '-';
         resultElement.className = 'gpa-goal-result';
         return;
@@ -5152,7 +5151,7 @@ function calculateRequiredGpa() {
         }
         
         const requiredGpa = ((targetGpa * (currentCredit + totalRemainingCredits)) - 
-                            (currentGpa * currentCredit) - plannedGradePoints) / remainingCredits;
+                            currentGradePoints - plannedGradePoints) / remainingCredits;
         
         // 결과 표시
         const requiredGpaFormatted = requiredGpa.toFixed(2);
@@ -5170,7 +5169,7 @@ function calculateRequiredGpa() {
     } else {
         // 기존 계산 방식 (학기별 계획 없음)
         const requiredGpa = ((targetGpa * (currentCredit + totalRemainingCredits)) - 
-                            (currentGpa * currentCredit)) / totalRemainingCredits;
+                            currentGradePoints) / totalRemainingCredits;
         
         // 결과 표시
         const requiredGpaFormatted = requiredGpa.toFixed(2);
@@ -5322,14 +5321,13 @@ function hasSavedGpaGoalData() {
 
 // 반영 평점 계산
 function calculateReflectedGpa() {
-    const currentCredit = parseFloat(document.getElementById('current-credit').textContent);
-    const currentGpa = parseFloat(document.getElementById('overall-gpa').textContent);
+    const { currentCredit, currentGradePoints, hasGradedCourses } = getGpaGoalBaseline();
     const semesterPlans = getSemesterPlans();
     
     const resultElement = document.getElementById('reflected-gpa-result');
     
     // 유효성 검사
-    if (isNaN(currentCredit) || isNaN(currentGpa)) {
+    if (!hasGradedCourses && semesterPlans.length === 0) {
         resultElement.textContent = '-';
         resultElement.className = 'gpa-goal-result';
         return;
@@ -5337,7 +5335,7 @@ function calculateReflectedGpa() {
     
     if (semesterPlans.length === 0) {
         // 학기별 계획이 없으면 현재 평점 표시
-        resultElement.textContent = currentGpa.toFixed(2);
+        resultElement.textContent = (currentCredit > 0 ? currentGradePoints / currentCredit : 0).toFixed(2);
         resultElement.className = 'gpa-goal-result calculated';
         return;
     }
@@ -5348,12 +5346,9 @@ function calculateReflectedGpa() {
         return sum + (plan.gpa * plan.credits);
     }, 0);
     
-    // 현재 총 평점 계산
-    const currentTotalGradePoints = currentGpa * currentCredit;
-    
     // 반영 평점 계산: (현재 총 평점 + 계획된 평점) / (현재 총학점 + 계획된 학점)
     const totalCredits = currentCredit + plannedCredits;
-    const totalGradePoints = currentTotalGradePoints + plannedGradePoints;
+    const totalGradePoints = currentGradePoints + plannedGradePoints;
     
     if (totalCredits > 0) {
         const reflectedGpa = totalGradePoints / totalCredits;
@@ -5433,67 +5428,78 @@ function enableGpaGoalPopupDrag() {
 
 //#region --- 재수강 계산기 기능 ---
 
-// 재수강 후보자 목록을 전역 변수로 관리
+// 재수강 예측은 현재 덱만 사용하고 원본 수강 기록을 수정하지 않는다.
 let currentRetakeCandidates = [];
+let retakeCandidateDeck = null;
 
-// 재수강 대상 과목 찾기 (C+ 이하)
-function getRetakeCandidates() {
-    // 이미 로드된 후보자가 있다면 반환
-    if (currentRetakeCandidates.length > 0) {
-        return currentRetakeCandidates;
-    }
-    
-    const retakeCandidates = [];
-    
-    // 모든 덱에서 과목들을 수집
-    Object.keys(decks).forEach(deckKey => {
-        const deck = decks[deckKey];
-        Object.keys(deck.years).forEach(yearKey => {
-            const year = deck.years[yearKey];
-            Object.keys(year).forEach(semesterKey => {
-                const semester = year[semesterKey];
-                // semester는 배열이므로 forEach로 순회
-                if (Array.isArray(semester)) {
-                    semester.forEach((course, courseIndex) => {
-                        if (course.grade && course.credit) {
-                            const gradePoint = gradeSystem[course.grade];
-                            // C+ 이하 (2.5 이하)인 과목만 재수강 대상으로 분류
-                            if (gradePoint !== undefined && gradePoint <= 2.5) {
-                                // 디버깅: 덱 데이터 구조 확인
-                                console.log('덱 과목 데이터:', course);
-                                
-                                // 과목명 가져오기
-                                let courseName = course.name || `과목${courseIndex + 1}`;
-                                if (course.code && courses[course.code]) {
-                                    courseName = getCourseName(course.code);
-                                }
-                                
-                                console.log('최종 과목명:', courseName);
-                                
-                                retakeCandidates.push({
-                                    deck: deckKey,
-                                    year: yearKey,
-                                    semester: semesterKey,
-                                    courseIndex: courseIndex,
-                                    courseName: courseName,
-                                    courseCode: course.code || '',
-                                    credit: course.credit,
-                                    currentGrade: course.grade,
-                                    currentGradePoint: gradePoint,
-                                    targetGrade: course.grade, // 기본값은 현재 성적
-                                    targetGradePoint: gradePoint // 기본값은 현재 평점
-                                });
-                            }
-                        }
-                    });
-                }
-            });
-        });
+function getGpaGoalSnapshot() {
+    const cards = Array.from(document.querySelectorAll('#semester-grid-container .taken-course'));
+    const graded = cards.filter(card =>
+        Number.isFinite(gradeSystem[card.dataset.grade]) && Number(card.dataset.credit) > 0
+    );
+    const effective = selectRetakeCourses(graded, card => card.dataset.courseCode, card => card.dataset.grade);
+    return effective.map(card => {
+        const { courseCode, courseName, credit, grade } = card.dataset;
+        const point = gradeSystem[grade];
+        const attempts = courseCode
+            ? graded.filter(other => other.dataset.courseCode && isEqualCourse(other.dataset.courseCode, courseCode)).length
+            : 1;
+        return {
+            key: courseCode ? JSON.stringify(['course', courseCode]) : JSON.stringify(['card', cards.indexOf(card), courseName]),
+            courseName,
+            courseCode,
+            credit: Number(credit),
+            currentGrade: grade,
+            currentGradePoint: point,
+            cap: attempts > 1 ? gradeSystem['B+'] : gradeSystem.A
+        };
     });
-    
-    // 전역 변수에 저장
-    currentRetakeCandidates = retakeCandidates;
-    return retakeCandidates;
+}
+
+function getSavedRetakeChoices() {
+    const data = loadFromLocalStorage('retakeChanges');
+    return data?.deck === currentDeck && Array.isArray(data.changes) ? new Map(
+        data.changes.filter(change => change && typeof change.key === 'string')
+            .map(change => [change.key, change.targetGrade])
+    ) : new Map();
+}
+
+function isAllowedRetakeGrade(course, grade) {
+    return grade === 'abandon' || (
+        Number.isFinite(gradeSystem[grade]) && gradeSystem[grade] <= course.cap
+    );
+}
+
+function getRetakeGain(course, targetGrade) {
+    return isAllowedRetakeGrade(course, targetGrade) && targetGrade !== 'abandon'
+        ? Math.max(0, gradeSystem[targetGrade] - course.currentGradePoint)
+        : 0;
+}
+
+function getGpaGoalBaseline() {
+    const selected = getSavedRetakeChoices();
+    let currentCredit = 0;
+    let currentGradePoints = 0;
+    const snapshot = getGpaGoalSnapshot();
+    for (const course of snapshot) {
+        const target = course.currentGradePoint <= gradeSystem['C+'] ? selected.get(course.key) : undefined;
+        if (target === 'abandon') continue;
+        currentCredit += course.credit;
+        currentGradePoints += (course.currentGradePoint + getRetakeGain(course, target)) * course.credit;
+    }
+    return { currentCredit, currentGradePoints, hasGradedCourses: snapshot.length > 0 };
+}
+
+function loadRetakeCandidates() {
+    const selected = getSavedRetakeChoices();
+    retakeCandidateDeck = currentDeck;
+    currentRetakeCandidates = getGpaGoalSnapshot()
+        .filter(course => course.currentGradePoint <= gradeSystem['C+'])
+        .map(course => ({
+            ...course,
+            targetGrade: isAllowedRetakeGrade(course, selected.get(course.key))
+                ? selected.get(course.key) : course.currentGrade
+        }));
 }
 
 // 재수강 팝업 표시
@@ -5501,6 +5507,7 @@ function showRetakeCoursesPopup() {
     const popup = document.getElementById('retake-courses-popup');
     if (popup) {
         popup.style.display = 'block';
+        loadRetakeCandidates();
         updateRetakeCoursesList();
         centerRetakeCoursesPopup();
         enableRetakeCoursesPopupDrag();
@@ -5569,7 +5576,7 @@ function enableRetakeCoursesPopupDrag() {
 
 // 재수강 과목 목록 업데이트
 function updateRetakeCoursesList() {
-    const retakeCandidates = getRetakeCandidates();
+    const retakeCandidates = currentRetakeCandidates;
     const listContainer = document.getElementById('retake-courses-list');
     
     if (!listContainer) return;
@@ -5608,7 +5615,7 @@ function updateRetakeCoursesList() {
             effectClass = 'abandon';
         } else {
             // 일반 재수강인 경우
-            const improvement = course.targetGradePoint - course.currentGradePoint;
+            const improvement = getRetakeGain(course, course.targetGrade);
             improvementText = improvement > 0 ? `+${improvement.toFixed(1)}` : improvement.toFixed(1);
             effectClass = improvement > 0 ? 'positive' : 'neutral';
         }
@@ -5626,7 +5633,7 @@ function updateRetakeCoursesList() {
                 <div class="retake-target-grade">
                     <select class="retake-grade-select" onchange="updateRetakeGrade(${index}, this.value)">
                         <option value="abandon" ${course.targetGrade === 'abandon' ? 'selected' : ''}>학점 포기</option>
-                        ${Object.keys(gradeSystem).map(grade => 
+                        ${gradeOptions.filter(grade => isAllowedRetakeGrade(course, grade)).map(grade =>
                             `<option value="${grade}" ${grade === course.targetGrade ? 'selected' : ''}>${grade} (${gradeSystem[grade]})</option>`
                         ).join('')}
                     </select>
@@ -5643,16 +5650,10 @@ function updateRetakeCoursesList() {
 
 // 재수강 성적 업데이트
 function updateRetakeGrade(index, newGrade) {
-    if (currentRetakeCandidates[index]) {
-        currentRetakeCandidates[index].targetGrade = newGrade;
-        
-        // 학점 포기인 경우 특별 처리
-        if (newGrade === 'abandon') {
-            currentRetakeCandidates[index].targetGradePoint = 'abandon';
-        } else {
-            currentRetakeCandidates[index].targetGradePoint = gradeSystem[newGrade];
-        }
-        
+    const course = currentRetakeCandidates[index];
+    if (retakeCandidateDeck === currentDeck && course && isAllowedRetakeGrade(course, newGrade)) {
+        course.targetGrade = newGrade;
+
         // 해당 행의 개선 효과 업데이트
         const row = document.querySelector(`[data-index="${index}"]`);
         if (row) {
@@ -5663,7 +5664,7 @@ function updateRetakeGrade(index, newGrade) {
                 effectElement.textContent = '제외';
                 effectElement.className = 'retake-effect abandon';
             } else {
-                const improvement = currentRetakeCandidates[index].targetGradePoint - currentRetakeCandidates[index].currentGradePoint;
+                const improvement = getRetakeGain(course, newGrade);
                 const improvementText = improvement > 0 ? `+${improvement.toFixed(1)}` : improvement.toFixed(1);
                 
                 effectElement.textContent = improvementText;
@@ -5719,6 +5720,7 @@ function resetRetakeChanges() {
     
     // 전역 변수 초기화
     currentRetakeCandidates = [];
+    retakeCandidateDeck = null;
     
     // 목표 평점 팝업의 반영 평점을 원래 값으로 복원
     updateGpaGoalDisplay();
@@ -5748,130 +5750,17 @@ function updateGpaGoalDisplay() {
 
 // 재수강 변경사항 저장
 function saveRetakeChanges() {
-    console.log('재수강 후보자 목록:', currentRetakeCandidates);
-    
-    // 모든 재수강 후보자 정보를 저장 (변경사항 여부와 관계없이)
-    const retakeData = {
-        timestamp: Date.now(),
-        changes: currentRetakeCandidates.map(course => ({
-            deck: course.deck,
-            year: course.year,
-            semester: course.semester,
-            courseIndex: course.courseIndex,
-            courseCode: course.code || '',
-            currentGrade: course.currentGrade,
-            targetGrade: course.targetGrade,
-            credit: course.credit
-        }))
-    };
-    
-    localStorage.setItem('retakeChanges', JSON.stringify(retakeData));
-    
-    // 목표평점계산기의 반영평점 업데이트
+    if (retakeCandidateDeck !== currentDeck) return;
+    saveToLocalStorage('retakeChanges', {
+        deck: currentDeck,
+        changes: currentRetakeCandidates.map(({ key, targetGrade }) => ({ key, targetGrade }))
+    });
     updateGpaGoalWithRetakeChanges();
-    
-    // 성공 메시지 표시
     alert(getText('retakeChangesSaved'));
-    
-    // 재수강 팝업은 닫지 않음 (사용자가 직접 닫을 수 있도록)
 }
 
-// 목표평점계산기에 재수강 변경사항 반영
 function updateGpaGoalWithRetakeChanges() {
-    const retakeData = localStorage.getItem('retakeChanges');
-    if (!retakeData) return;
-    
-    try {
-        const data = JSON.parse(retakeData);
-        const changes = data.changes;
-        
-        if (changes.length === 0) return;
-        
-        // 현재 평점과 학점 가져오기
-        const currentGpaElement = document.getElementById('overall-gpa');
-        const currentCreditElement = document.getElementById('current-credit');
-        
-        if (!currentGpaElement || !currentCreditElement) return;
-        
-        const currentGpa = parseFloat(currentGpaElement.textContent);
-        const currentCredit = parseFloat(currentCreditElement.textContent);
-        
-        if (isNaN(currentGpa) || isNaN(currentCredit)) return;
-        
-        // 재수강 변경사항을 반영한 평점 계산
-        let totalGradePoints = currentGpa * currentCredit;
-        let adjustedTotalCredit = currentCredit;
-        
-        changes.forEach(change => {
-            if (change.targetGrade === 'abandon') {
-                // 학점 포기인 경우: 해당 과목의 학점과 평점을 완전히 제거
-                const currentGradePoint = gradeSystem[change.currentGrade];
-                const removedGradePoints = currentGradePoint * change.credit;
-                totalGradePoints -= removedGradePoints;
-                adjustedTotalCredit -= change.credit;
-            } else {
-                // 일반 재수강인 경우: 평점만 변경
-                const currentGradePoint = gradeSystem[change.currentGrade];
-                const targetGradePoint = gradeSystem[change.targetGrade];
-                const gradePointDifference = targetGradePoint - currentGradePoint;
-                
-                if (gradePointDifference !== 0) {
-                    totalGradePoints += gradePointDifference * change.credit;
-                }
-            }
-        });
-        
-        const adjustedGpa = adjustedTotalCredit > 0 ? totalGradePoints / adjustedTotalCredit : 0;
-        
-        // 목표평점계산기 팝업이 열려있다면 반영평점과 필요평점 업데이트
-        const gpaGoalPopup = document.getElementById('gpa-goal-popup');
-        if (gpaGoalPopup && gpaGoalPopup.style.display !== 'none') {
-            // 반영평점 업데이트
-            const reflectedGpaElement = document.getElementById('reflected-gpa-result');
-            if (reflectedGpaElement) {
-                reflectedGpaElement.textContent = adjustedGpa.toFixed(2);
-                reflectedGpaElement.className = 'gpa-goal-result calculated success';
-            }
-            
-            // 필요평점 재계산
-            const targetGpaInput = document.getElementById('target-gpa-input');
-            const totalRemainingCreditsInput = document.getElementById('total-remaining-credits');
-            
-            if (targetGpaInput && totalRemainingCreditsInput) {
-                const targetGpa = parseFloat(targetGpaInput.value);
-                const remainingCredits = parseInt(totalRemainingCreditsInput.value);
-                
-                if (!isNaN(targetGpa) && !isNaN(remainingCredits)) {
-                    // 필요평점 계산: (목표 총 평점 × (조정된 총학점 + 남은 학점) - 조정된 총 평점 × 조정된 총학점) ÷ 남은 학점
-                    const totalCredits = adjustedTotalCredit + remainingCredits;
-                    const requiredGpa = ((targetGpa * totalCredits) - (adjustedGpa * adjustedTotalCredit)) / remainingCredits;
-                    
-                    const requiredGpaElement = document.getElementById('required-gpa-result');
-                    if (requiredGpaElement) {
-                        const requiredGpaFormatted = requiredGpa.toFixed(2);
-                        requiredGpaElement.textContent = requiredGpaFormatted;
-                        requiredGpaElement.className = 'gpa-goal-result calculated';
-                        
-                        // 결과에 따른 스타일 적용
-                        if (requiredGpa <= 4.5 && requiredGpa >= 0) {
-                            requiredGpaElement.classList.add('success');
-                            requiredGpaElement.classList.remove('error');
-                        } else {
-                            requiredGpaElement.classList.add('error');
-                            requiredGpaElement.classList.remove('success');
-                        }
-                    }
-                }
-            }
-        }
-        
-        console.log('재수강 변경사항이 목표평점계산기에 반영되었습니다:', {
-            originalGPA: currentGpa,
-            adjustedGPA: adjustedGpa,
-            changes: changes
-        });
-        
-    } catch (error) {
-        console.error('재수강 변경사항 반영 중 오류:', error);
-    }
+    calculateRequiredGpa();
+    // 목표값을 아직 입력하지 않아도 재수강 반영 평점은 확인할 수 있다.
+    calculateReflectedGpa();
 }
